@@ -1,0 +1,961 @@
+district,indicator,trend,p_value,tau,s_statistic,z_statistic,sens_slope,significant
+Bagerhat,AirTemp_degC,no trend,0.2758,0.2727,15.0,1.0899,0.026943,No
+Bagerhat,Dewpoint_degC,no trend,0.7555,-0.0909,-5.0,-0.3114,-0.02082,No
+Bagerhat,Drought_Index,no trend,1.0,-0.0182,-1.0,0.0,-0.004222,No
+Bagerhat,EVI,increasing,0.0127,0.6,33.0,2.4912,0.003537,Yes
+Bagerhat,Fire_T21_K,no trend,0.3166,0.2182,12.0,1.0014,0.0,No
+Bagerhat,JRC_Water_pct,no trend,1.0,0.0,0.0,0,0.0,No
+Bagerhat,LST_degC,no trend,0.2758,-0.2727,-15.0,-1.0899,-0.043289,No
+Bagerhat,MNDWI,no trend,0.2129,-0.3091,-17.0,-1.2456,-0.000786,No
+Bagerhat,NDBI,no trend,0.2758,-0.2727,-15.0,-1.0899,-0.000914,No
+Bagerhat,NDVI,no trend,0.1611,0.3455,19.0,1.4013,0.002544,No
+Bagerhat,PopDensity_per_km2,decreasing,0.0008,-0.7273,-40.0,-3.3361,-0.009233,Yes
+Bagerhat,Rainfall_mm,no trend,1.0,-0.0182,-1.0,0.0,-7.646078,No
+Bagerhat,SoilOC_g_per_kg,no trend,1.0,0.0,0.0,0,0.0,No
+Bagerhat,TreeCover_frac,increasing,0.0081,0.5455,30.0,2.6473,0.001544,Yes
+Bagerhat,UHI_degC,no trend,0.2758,-0.2727,-15.0,-1.0899,-0.073089,No
+Bandarban,AirTemp_degC,increasing,0.043,0.4909,27.0,2.0241,0.066475,Yes
+Bandarban,Dewpoint_degC,no trend,0.7555,-0.0909,-5.0,-0.3114,-0.012875,No
+Bandarban,Drought_Index,no trend,0.6404,-0.1273,-7.0,-0.4671,-0.0141,No
+Bandarban,EVI,no trend,0.7555,-0.0909,-5.0,-0.3114,-0.000317,No
+Bandarban,Fire_T21_K,no trend,0.2758,-0.2727,-15.0,-1.0899,-0.340933,No
+Bandarban,JRC_Water_pct,no trend,1.0,0.0,0.0,0,0.0,No
+Bandarban,LST_degC,no trend,0.4363,-0.2,-11.0,-0.7785,-0.1041,No
+Bandarban,MNDWI,no trend,0.3502,-0.2364,-13.0,-0.9342,-0.0004,No
+Bandarban,NDBI,no trend,0.2129,0.3091,17.0,1.2456,0.00092,No
+Bandarban,NDVI,no trend,0.6404,0.1273,7.0,0.4671,0.001425,No
+Bandarban,PopDensity_per_km2,increasing,0.0008,0.7273,40.0,3.3361,0.01265,Yes
+Bandarban,Rainfall_mm,no trend,0.6404,-0.1273,-7.0,-0.4671,-46.2621,No
+Bandarban,SoilOC_g_per_kg,no trend,1.0,0.0,0.0,0,0.0,No
+Bandarban,TreeCover_frac,decreasing,0.0081,-0.5455,-30.0,-2.6473,-0.000522,Yes
+Bandarban,UHI_degC,no trend,1.0,0.0,0.0,0,0.0,No
+Barguna,AirTemp_degC,no trend,0.1611,0.3455,19.0,1.4013,0.03527,No
+Barguna,Dewpoint_degC,no trend,0.8763,-0.0545,-3.0,-0.1557,-0.0133,No
+Barguna,Drought_Index,no trend,0.8763,-0.0545,-3.0,-0.1557,-0.00837,No
+Barguna,EVI,increasing,0.0051,0.6727,37.0,2.8026,0.003589,Yes
+Barguna,Fire_T21_K,no trend,0.1547,-0.1818,-10.0,-1.423,0.0,No
+Barguna,JRC_Water_pct,no trend,1.0,0.0,0.0,0,0.0,No
+Barguna,LST_degC,no trend,0.1611,-0.3455,-19.0,-1.4013,-0.0764,No
+Barguna,MNDWI,no trend,0.2758,0.2727,15.0,1.0899,0.000633,No
+Barguna,NDBI,no trend,0.1611,-0.3455,-19.0,-1.4013,-0.002775,No
+Barguna,NDVI,no trend,0.0725,0.4364,24.0,1.796,0.004089,No
+Barguna,PopDensity_per_km2,increasing,0.0008,0.7273,40.0,3.3361,0.012256,Yes
+Barguna,Rainfall_mm,no trend,0.8763,-0.0545,-3.0,-0.1557,-19.2884,No
+Barguna,SoilOC_g_per_kg,no trend,1.0,0.0,0.0,0,0.0,No
+Barguna,TreeCover_frac,increasing,0.0081,0.5455,30.0,2.6473,0.001733,Yes
+Barguna,UHI_degC,no trend,0.2007,-0.3091,-17.0,-1.2797,-0.13025,No
+Barisal,AirTemp_degC,no trend,0.2129,0.3091,17.0,1.2456,0.036525,No
+Barisal,Dewpoint_degC,no trend,0.8763,-0.0545,-3.0,-0.1557,-0.006075,No
+Barisal,Drought_Index,no trend,0.7555,-0.0909,-5.0,-0.3114,-0.012514,No
+Barisal,EVI,no trend,0.2758,0.2727,15.0,1.0899,0.001967,No
+Barisal,Fire_T21_K,no trend,0.3491,-0.1636,-9.0,-0.9363,0.0,No
+Barisal,JRC_Water_pct,no trend,1.0,0.0,0.0,0,0.0,No
+Barisal,LST_degC,no trend,0.2758,-0.2727,-15.0,-1.0899,-0.037444,No
+Barisal,MNDWI,no trend,0.5334,-0.1636,-9.0,-0.6228,-0.0007,No
+Barisal,NDBI,no trend,0.3502,-0.2364,-13.0,-0.9342,-0.001,No
+Barisal,NDVI,no trend,0.8763,0.0545,3.0,0.1557,0.0003,No
+Barisal,PopDensity_per_km2,decreasing,0.0008,-0.7273,-40.0,-3.3361,-0.006167,Yes
+Barisal,Rainfall_mm,no trend,0.7555,-0.0909,-5.0,-0.3114,-28.945429,No
+Barisal,SoilOC_g_per_kg,no trend,1.0,0.0,0.0,0,0.0,No
+Barisal,TreeCover_frac,increasing,0.0081,0.5455,30.0,2.6473,0.003244,Yes
+Barisal,UHI_degC,no trend,0.31,0.2545,14.0,1.0151,0.1148,No
+Bhola,AirTemp_degC,no trend,0.0868,0.4182,23.0,1.7127,0.0429,No
+Bhola,Dewpoint_degC,no trend,1.0,-0.0182,-1.0,0.0,-0.0011,No
+Bhola,Drought_Index,no trend,0.5334,-0.1636,-9.0,-0.6228,-0.0142,No
+Bhola,EVI,increasing,0.043,0.4909,27.0,2.0241,0.002486,Yes
+Bhola,Fire_T21_K,no trend,0.5478,-0.1273,-7.0,-0.601,0.0,No
+Bhola,JRC_Water_pct,no trend,1.0,0.0,0.0,0,0.0,No
+Bhola,LST_degC,no trend,0.3502,-0.2364,-13.0,-0.9342,-0.040367,No
+Bhola,MNDWI,no trend,0.6404,-0.1273,-7.0,-0.4671,-9e-05,No
+Bhola,NDBI,no trend,0.0617,-0.4545,-25.0,-1.8684,-0.003144,No
+Bhola,NDVI,no trend,0.1611,0.3455,19.0,1.4013,0.001737,No
+Bhola,PopDensity_per_km2,increasing,0.0008,0.7273,40.0,3.3361,0.02155,Yes
+Bhola,Rainfall_mm,no trend,0.5334,-0.1636,-9.0,-0.6228,-38.9903,No
+Bhola,SoilOC_g_per_kg,no trend,1.0,0.0,0.0,0,0.0,No
+Bhola,TreeCover_frac,increasing,0.0081,0.5455,30.0,2.6473,0.003544,Yes
+Bhola,UHI_degC,no trend,0.4822,0.1818,10.0,0.7028,0.042786,No
+Bogra,AirTemp_degC,no trend,0.0868,0.4182,23.0,1.7127,0.0531,No
+Bogra,Dewpoint_degC,no trend,0.4363,-0.2,-11.0,-0.7785,-0.014333,No
+Bogra,Drought_Index,no trend,0.6404,-0.1273,-7.0,-0.4671,-0.015322,No
+Bogra,EVI,no trend,0.0868,0.4182,23.0,1.7127,0.002389,No
+Bogra,Fire_T21_K,no trend,0.7555,-0.0909,-5.0,-0.3114,-0.0434,No
+Bogra,JRC_Water_pct,no trend,1.0,0.0,0.0,0,0.0,No
+Bogra,LST_degC,no trend,0.0868,-0.4182,-23.0,-1.7127,-0.099933,No
+Bogra,MNDWI,no trend,0.9378,0.0364,2.0,0.0781,0.0001,No
+Bogra,NDBI,no trend,0.7555,-0.0909,-5.0,-0.3114,-0.0003,No
+Bogra,NDVI,increasing,0.043,0.4909,27.0,2.0241,0.00216,Yes
+Bogra,PopDensity_per_km2,increasing,0.0008,0.7273,40.0,3.3361,0.065483,Yes
+Bogra,Rainfall_mm,no trend,0.6404,-0.1273,-7.0,-0.4671,-27.093211,No
+Bogra,SoilOC_g_per_kg,no trend,1.0,0.0,0.0,0,0.0,No
+Bogra,TreeCover_frac,increasing,0.0081,0.5455,30.0,2.6473,0.008633,Yes
+Bogra,UHI_degC,no trend,0.2129,-0.3091,-17.0,-1.2456,-0.034,No
+Brahamanbaria,AirTemp_degC,increasing,0.0195,0.5636,31.0,2.3355,0.0694,Yes
+Brahamanbaria,Dewpoint_degC,no trend,1.0,-0.0182,-1.0,0.0,-0.002533,No
+Brahamanbaria,Drought_Index,no trend,0.6404,-0.1273,-7.0,-0.4671,-0.007157,No
+Brahamanbaria,EVI,increasing,0.0018,0.7455,41.0,3.114,0.0042,Yes
+Brahamanbaria,Fire_T21_K,no trend,0.4363,-0.2,-11.0,-0.7785,-0.3865,No
+Brahamanbaria,JRC_Water_pct,no trend,1.0,0.0,0.0,0,0.0,No
+Brahamanbaria,LST_degC,no trend,0.4363,-0.2,-11.0,-0.7785,-0.052833,No
+Brahamanbaria,MNDWI,decreasing,0.0195,-0.5636,-31.0,-2.3355,-0.001667,Yes
+Brahamanbaria,NDBI,decreasing,0.0051,-0.6727,-37.0,-2.8026,-0.0019,Yes
+Brahamanbaria,NDVI,increasing,0.0018,0.7455,41.0,3.114,0.00546,Yes
+Brahamanbaria,PopDensity_per_km2,increasing,0.0008,0.7273,40.0,3.3361,0.125033,Yes
+Brahamanbaria,Rainfall_mm,no trend,0.6404,-0.1273,-7.0,-0.4671,-16.933414,No
+Brahamanbaria,SoilOC_g_per_kg,no trend,1.0,0.0,0.0,0,0.0,No
+Brahamanbaria,TreeCover_frac,increasing,0.0081,0.5455,30.0,2.6473,0.001956,Yes
+Brahamanbaria,UHI_degC,no trend,0.3166,-0.2182,-12.0,-1.0014,0.0,No
+Chandpur,AirTemp_degC,increasing,0.043,0.4909,27.0,2.0241,0.06285,Yes
+Chandpur,Dewpoint_degC,no trend,1.0,0.0182,1.0,0.0,0.001517,No
+Chandpur,Drought_Index,no trend,0.6404,-0.1273,-7.0,-0.4671,-0.01364,No
+Chandpur,EVI,no trend,0.4363,0.2,11.0,0.7785,0.00065,No
+Chandpur,Fire_T21_K,no trend,0.2504,-0.2727,-15.0,-1.1495,-0.925086,No
+Chandpur,JRC_Water_pct,no trend,1.0,0.0,0.0,0,0.0,No
+Chandpur,LST_degC,no trend,0.0868,-0.4182,-23.0,-1.7127,-0.075011,No
+Chandpur,MNDWI,no trend,1.0,-0.0182,-1.0,0.0,-0.0001,No
+Chandpur,NDBI,no trend,0.0868,-0.4182,-23.0,-1.7127,-0.001775,No
+Chandpur,NDVI,no trend,0.3502,-0.2364,-13.0,-0.9342,-0.001911,No
+Chandpur,PopDensity_per_km2,increasing,0.0008,0.7273,40.0,3.3361,0.041875,Yes
+Chandpur,Rainfall_mm,no trend,0.6404,-0.1273,-7.0,-0.4671,-32.52854,No
+Chandpur,SoilOC_g_per_kg,no trend,1.0,0.0,0.0,0,0.0,No
+Chandpur,TreeCover_frac,increasing,0.0081,0.5455,30.0,2.6473,0.002478,Yes
+Chandpur,UHI_degC,no trend,0.649,0.1091,6.0,0.4552,0.0,No
+Chittagong,AirTemp_degC,increasing,0.043,0.4909,27.0,2.0241,0.060557,Yes
+Chittagong,Dewpoint_degC,no trend,0.7555,-0.0909,-5.0,-0.3114,-0.008012,No
+Chittagong,Drought_Index,no trend,0.4363,-0.2,-11.0,-0.7785,-0.0064,No
+Chittagong,EVI,no trend,0.3502,0.2364,13.0,0.9342,0.001675,No
+Chittagong,Fire_T21_K,increasing,0.0293,0.5273,29.0,2.1798,0.481525,Yes
+Chittagong,JRC_Water_pct,no trend,1.0,0.0,0.0,0,0.0,No
+Chittagong,LST_degC,no trend,0.4363,-0.2,-11.0,-0.7785,-0.066383,No
+Chittagong,MNDWI,decreasing,0.0155,-0.5818,-32.0,-2.4207,-0.00097,Yes
+Chittagong,NDBI,no trend,1.0,-0.0182,-1.0,0.0,-0.000533,No
+Chittagong,NDVI,no trend,0.5334,0.1636,9.0,0.6228,0.001433,No
+Chittagong,PopDensity_per_km2,increasing,0.0008,0.7273,40.0,3.3361,0.105113,Yes
+Chittagong,Rainfall_mm,no trend,0.4363,-0.2,-11.0,-0.7785,-19.19445,No
+Chittagong,SoilOC_g_per_kg,no trend,1.0,0.0,0.0,0,0.0,No
+Chittagong,TreeCover_frac,decreasing,0.0081,-0.5455,-30.0,-2.6473,-0.001222,Yes
+Chittagong,UHI_degC,no trend,0.6404,0.1273,7.0,0.4671,0.047525,No
+Chuadanga,AirTemp_degC,no trend,0.4363,0.2,11.0,0.7785,0.018529,No
+Chuadanga,Dewpoint_degC,no trend,0.5334,-0.1636,-9.0,-0.6228,-0.01705,No
+Chuadanga,Drought_Index,no trend,0.6404,-0.1273,-7.0,-0.4671,-0.002925,No
+Chuadanga,EVI,increasing,0.0155,0.5818,32.0,2.4207,0.002714,Yes
+Chuadanga,Fire_T21_K,no trend,0.5846,0.1455,8.0,0.5466,0.502233,No
+Chuadanga,JRC_Water_pct,no trend,1.0,0.0,0.0,0,0.0,No
+Chuadanga,LST_degC,no trend,0.1611,-0.3455,-19.0,-1.4013,-0.105457,No
+Chuadanga,MNDWI,no trend,1.0,-0.0182,-1.0,0.0,-0.00015,No
+Chuadanga,NDBI,decreasing,0.0293,-0.5273,-29.0,-2.1798,-0.0022,Yes
+Chuadanga,NDVI,no trend,0.1195,0.3818,21.0,1.557,0.002483,No
+Chuadanga,PopDensity_per_km2,increasing,0.0008,0.7273,40.0,3.3361,0.047437,Yes
+Chuadanga,Rainfall_mm,no trend,0.6404,-0.1273,-7.0,-0.4671,-4.814475,No
+Chuadanga,SoilOC_g_per_kg,no trend,1.0,0.0,0.0,0,0.0,No
+Chuadanga,TreeCover_frac,increasing,0.0081,0.5455,30.0,2.6473,0.010811,Yes
+Chuadanga,UHI_degC,no trend,0.6397,-0.0909,-5.0,-0.4682,0.0,No
+Comilla,AirTemp_degC,increasing,0.043,0.4909,27.0,2.0241,0.0663,Yes
+Comilla,Dewpoint_degC,no trend,1.0,-0.0182,-1.0,0.0,-0.0075,No
+Comilla,Drought_Index,no trend,0.4363,-0.2,-11.0,-0.7785,-0.0147,No
+Comilla,EVI,no trend,0.1611,0.3455,19.0,1.4013,0.002629,No
+Comilla,Fire_T21_K,no trend,1.0,0.0182,1.0,0.0,0.0598,No
+Comilla,JRC_Water_pct,no trend,1.0,0.0,0.0,0,0.0,No
+Comilla,LST_degC,no trend,0.1195,-0.3818,-21.0,-1.557,-0.09195,No
+Comilla,MNDWI,no trend,0.0617,-0.4545,-25.0,-1.8684,-0.001043,No
+Comilla,NDBI,decreasing,0.0195,-0.5636,-31.0,-2.3355,-0.00165,Yes
+Comilla,NDVI,no trend,0.3502,0.2364,13.0,0.9342,0.001829,No
+Comilla,PopDensity_per_km2,increasing,0.0008,0.7273,40.0,3.3361,0.117188,Yes
+Comilla,Rainfall_mm,no trend,0.4363,-0.2,-11.0,-0.7785,-37.81322,No
+Comilla,SoilOC_g_per_kg,no trend,1.0,0.0,0.0,0,0.0,No
+Comilla,TreeCover_frac,increasing,0.0081,0.5455,30.0,2.6473,0.0018,Yes
+Comilla,UHI_degC,no trend,0.4238,0.2,11.0,0.7998,0.0953,No
+Cox's Bazar,AirTemp_degC,no trend,0.0617,0.4545,25.0,1.8684,0.05695,No
+Cox's Bazar,Dewpoint_degC,no trend,0.8763,-0.0545,-3.0,-0.1557,-0.00725,No
+Cox's Bazar,Drought_Index,no trend,0.8763,-0.0545,-3.0,-0.1557,-0.001012,No
+Cox's Bazar,EVI,no trend,0.1195,0.3818,21.0,1.557,0.001867,No
+Cox's Bazar,Fire_T21_K,no trend,1.0,-0.0182,-1.0,0.0,-0.04905,No
+Cox's Bazar,JRC_Water_pct,no trend,1.0,0.0,0.0,0,0.0,No
+Cox's Bazar,LST_degC,no trend,0.1195,-0.3818,-21.0,-1.557,-0.087986,No
+Cox's Bazar,MNDWI,no trend,0.754,-0.0909,-5.0,-0.3133,-0.0002,No
+Cox's Bazar,NDBI,no trend,0.2129,-0.3091,-17.0,-1.2456,-0.0009,No
+Cox's Bazar,NDVI,increasing,0.043,0.4909,27.0,2.0241,0.003344,Yes
+Cox's Bazar,PopDensity_per_km2,increasing,0.0008,0.7273,40.0,3.3361,0.1351,Yes
+Cox's Bazar,Rainfall_mm,no trend,1.0,-0.0182,-1.0,0.0,-2.750463,No
+Cox's Bazar,SoilOC_g_per_kg,no trend,1.0,0.0,0.0,0,0.0,No
+Cox's Bazar,TreeCover_frac,increasing,0.0081,0.5455,30.0,2.6473,0.0025,Yes
+Cox's Bazar,UHI_degC,no trend,0.4363,-0.2,-11.0,-0.7785,-0.02244,No
+Dhaka,AirTemp_degC,no trend,0.0868,0.4182,23.0,1.7127,0.05455,No
+Dhaka,Dewpoint_degC,no trend,0.7555,0.0909,5.0,0.3114,0.010167,No
+Dhaka,Drought_Index,no trend,1.0,0.0182,1.0,0.0,0.0009,No
+Dhaka,EVI,no trend,0.7555,0.0909,5.0,0.3114,0.000511,No
+Dhaka,Fire_T21_K,no trend,0.8763,0.0545,3.0,0.1557,0.093788,No
+Dhaka,JRC_Water_pct,no trend,1.0,0.0,0.0,0,0.0,No
+Dhaka,LST_degC,no trend,0.2129,-0.3091,-17.0,-1.2456,-0.059629,No
+Dhaka,MNDWI,decreasing,0.043,-0.4909,-27.0,-2.0241,-0.001244,Yes
+Dhaka,NDBI,no trend,0.8763,-0.0545,-3.0,-0.1557,-2.9e-05,No
+Dhaka,NDVI,no trend,0.8763,-0.0545,-3.0,-0.1557,-0.000743,No
+Dhaka,PopDensity_per_km2,increasing,0.0008,0.7273,40.0,3.3361,1.615383,Yes
+Dhaka,Rainfall_mm,no trend,1.0,0.0182,1.0,0.0,1.916425,No
+Dhaka,SoilOC_g_per_kg,no trend,1.0,0.0,0.0,0,0.0,No
+Dhaka,TreeCover_frac,increasing,0.0081,0.5455,30.0,2.6473,0.003533,Yes
+Dhaka,UHI_degC,no trend,0.6404,-0.1273,-7.0,-0.4671,-0.018663,No
+Dinajpur,AirTemp_degC,no trend,0.2758,0.2727,15.0,1.0899,0.0525,No
+Dinajpur,Dewpoint_degC,no trend,0.2758,-0.2727,-15.0,-1.0899,-0.027275,No
+Dinajpur,Drought_Index,no trend,0.2129,-0.3091,-17.0,-1.2456,-0.02395,No
+Dinajpur,EVI,increasing,0.0081,0.6364,35.0,2.6469,0.002987,Yes
+Dinajpur,Fire_T21_K,decreasing,0.0293,-0.5273,-29.0,-2.1798,-1.366,Yes
+Dinajpur,JRC_Water_pct,no trend,1.0,0.0,0.0,0,0.0,No
+Dinajpur,LST_degC,no trend,0.0617,-0.4545,-25.0,-1.8684,-0.07708,No
+Dinajpur,MNDWI,no trend,0.31,0.2545,14.0,1.0151,0.00085,No
+Dinajpur,NDBI,no trend,0.1611,-0.3455,-19.0,-1.4013,-0.001467,No
+Dinajpur,NDVI,no trend,0.6404,0.1273,7.0,0.4671,0.00115,No
+Dinajpur,PopDensity_per_km2,increasing,0.0008,0.7273,40.0,3.3361,0.04529,Yes
+Dinajpur,Rainfall_mm,no trend,0.2129,-0.3091,-17.0,-1.2456,-50.206483,No
+Dinajpur,SoilOC_g_per_kg,no trend,1.0,0.0,0.0,0,0.0,No
+Dinajpur,TreeCover_frac,increasing,0.0081,0.5455,30.0,2.6473,0.006556,Yes
+Dinajpur,UHI_degC,decreasing,0.0059,-0.6545,-36.0,-2.7555,-0.0584,Yes
+Faridpur,AirTemp_degC,no trend,0.2758,0.2727,15.0,1.0899,0.03132,No
+Faridpur,Dewpoint_degC,no trend,0.8763,-0.0545,-3.0,-0.1557,-0.002643,No
+Faridpur,Drought_Index,no trend,0.5334,-0.1636,-9.0,-0.6228,-0.003717,No
+Faridpur,EVI,increasing,0.0195,0.5636,31.0,2.3355,0.0039,Yes
+Faridpur,Fire_T21_K,no trend,0.1195,-0.3818,-21.0,-1.557,-1.3057,No
+Faridpur,JRC_Water_pct,no trend,1.0,0.0,0.0,0,0.0,No
+Faridpur,LST_degC,decreasing,0.043,-0.4909,-27.0,-2.0241,-0.094643,Yes
+Faridpur,MNDWI,no trend,0.1195,-0.3818,-21.0,-1.557,-0.0005,No
+Faridpur,NDBI,decreasing,0.043,-0.4909,-27.0,-2.0241,-0.000543,Yes
+Faridpur,NDVI,no trend,0.0868,0.4182,23.0,1.7127,0.0023,No
+Faridpur,PopDensity_per_km2,increasing,0.0008,0.7273,40.0,3.3361,0.0342,Yes
+Faridpur,Rainfall_mm,no trend,0.5334,-0.1636,-9.0,-0.6228,-7.551867,No
+Faridpur,SoilOC_g_per_kg,no trend,1.0,0.0,0.0,0,0.0,No
+Faridpur,TreeCover_frac,increasing,0.0081,0.5455,30.0,2.6473,0.0027,Yes
+Faridpur,UHI_degC,no trend,0.1195,0.3818,21.0,1.557,0.0672,No
+Feni,AirTemp_degC,increasing,0.0195,0.5636,31.0,2.3355,0.059186,Yes
+Feni,Dewpoint_degC,no trend,1.0,-0.0182,-1.0,0.0,-0.0017,No
+Feni,Drought_Index,no trend,0.4363,-0.2,-11.0,-0.7785,-0.015575,No
+Feni,EVI,no trend,0.0617,0.4545,25.0,1.8684,0.003675,No
+Feni,Fire_T21_K,increasing,0.0328,0.4909,27.0,2.1348,1030.417,Yes
+Feni,JRC_Water_pct,no trend,1.0,0.0,0.0,0,0.0,No
+Feni,LST_degC,no trend,0.2129,-0.3091,-17.0,-1.2456,-0.11845,No
+Feni,MNDWI,no trend,0.1195,-0.3818,-21.0,-1.557,-0.0006,No
+Feni,NDBI,no trend,0.4363,-0.2,-11.0,-0.7785,-0.0013,No
+Feni,NDVI,no trend,0.5334,0.1636,9.0,0.6228,0.001622,No
+Feni,PopDensity_per_km2,increasing,0.0008,0.7273,40.0,3.3361,0.10835,Yes
+Feni,Rainfall_mm,no trend,0.4363,-0.2,-11.0,-0.7785,-48.0829,No
+Feni,SoilOC_g_per_kg,no trend,1.0,0.0,0.0,0,0.0,No
+Feni,TreeCover_frac,increasing,0.0081,0.5455,30.0,2.6473,0.001644,Yes
+Feni,UHI_degC,no trend,0.6404,0.1273,7.0,0.4671,0.035925,No
+Gaibandha,AirTemp_degC,no trend,0.1195,0.3818,21.0,1.557,0.05505,No
+Gaibandha,Dewpoint_degC,no trend,0.7555,-0.0909,-5.0,-0.3114,-0.0094,No
+Gaibandha,Drought_Index,no trend,0.3502,-0.2364,-13.0,-0.9342,-0.021467,No
+Gaibandha,EVI,increasing,0.0293,0.5273,29.0,2.1798,0.0027,Yes
+Gaibandha,Fire_T21_K,no trend,0.2758,-0.2727,-15.0,-1.0899,-0.595967,No
+Gaibandha,JRC_Water_pct,no trend,1.0,0.0,0.0,0,0.0,No
+Gaibandha,LST_degC,no trend,0.1195,-0.3818,-21.0,-1.557,-0.094714,No
+Gaibandha,MNDWI,no trend,0.7555,0.0909,5.0,0.3114,0.000543,No
+Gaibandha,NDBI,no trend,0.8763,-0.0545,-3.0,-0.1557,-4.3e-05,No
+Gaibandha,NDVI,no trend,0.4363,0.2,11.0,0.7785,0.001567,No
+Gaibandha,PopDensity_per_km2,increasing,0.0008,0.7273,40.0,3.3361,0.056825,Yes
+Gaibandha,Rainfall_mm,no trend,0.2758,-0.2727,-15.0,-1.0899,-46.4114,No
+Gaibandha,SoilOC_g_per_kg,no trend,1.0,0.0,0.0,0,0.0,No
+Gaibandha,TreeCover_frac,increasing,0.0081,0.5455,30.0,2.6473,0.009511,Yes
+Gaibandha,UHI_degC,no trend,0.1611,-0.3455,-19.0,-1.4013,-0.04488,No
+Gazipur,AirTemp_degC,increasing,0.043,0.4909,27.0,2.0241,0.067438,Yes
+Gazipur,Dewpoint_degC,no trend,0.8763,0.0545,3.0,0.1557,0.0095,No
+Gazipur,Drought_Index,no trend,0.7555,0.0909,5.0,0.3114,0.00386,No
+Gazipur,EVI,no trend,0.0868,0.4182,23.0,1.7127,0.002143,No
+Gazipur,Fire_T21_K,no trend,0.5334,0.1636,9.0,0.6228,0.094333,No
+Gazipur,JRC_Water_pct,no trend,1.0,0.0,0.0,0,0.0,No
+Gazipur,LST_degC,no trend,0.6404,-0.1273,-7.0,-0.4671,-0.044233,No
+Gazipur,MNDWI,no trend,0.4363,-0.2,-11.0,-0.7785,-0.00045,No
+Gazipur,NDBI,no trend,0.7555,-0.0909,-5.0,-0.3114,-0.00055,No
+Gazipur,NDVI,no trend,0.5334,0.1636,9.0,0.6228,0.00169,No
+Gazipur,PopDensity_per_km2,increasing,0.0008,0.7273,40.0,3.3361,0.651283,Yes
+Gazipur,Rainfall_mm,no trend,0.7555,0.0909,5.0,0.3114,8.21668,No
+Gazipur,SoilOC_g_per_kg,no trend,1.0,0.0,0.0,0,0.0,No
+Gazipur,TreeCover_frac,increasing,0.0081,0.5455,30.0,2.6473,0.003022,Yes
+Gazipur,UHI_degC,no trend,0.0617,0.4545,25.0,1.8684,0.0892,No
+Gopalganj,AirTemp_degC,no trend,0.2129,0.3091,17.0,1.2456,0.03138,No
+Gopalganj,Dewpoint_degC,no trend,0.8763,-0.0545,-3.0,-0.1557,-0.0048,No
+Gopalganj,Drought_Index,no trend,0.6404,-0.1273,-7.0,-0.4671,-0.01085,No
+Gopalganj,EVI,increasing,0.0293,0.5273,29.0,2.1798,0.002711,Yes
+Gopalganj,Fire_T21_K,no trend,0.0617,-0.4545,-25.0,-1.8684,-0.918513,No
+Gopalganj,JRC_Water_pct,no trend,1.0,0.0,0.0,0,0.0,No
+Gopalganj,LST_degC,decreasing,0.0195,-0.5636,-31.0,-2.3355,-0.109929,Yes
+Gopalganj,MNDWI,no trend,0.5334,-0.1636,-9.0,-0.6228,-0.000862,No
+Gopalganj,NDBI,no trend,0.2758,-0.2727,-15.0,-1.0899,-0.0014,No
+Gopalganj,NDVI,no trend,0.8763,0.0545,3.0,0.1557,0.000267,No
+Gopalganj,PopDensity_per_km2,decreasing,0.0325,-0.4727,-26.0,-2.1385,-0.0007,Yes
+Gopalganj,Rainfall_mm,no trend,0.6404,-0.1273,-7.0,-0.4671,-21.2448,No
+Gopalganj,SoilOC_g_per_kg,no trend,1.0,0.0,0.0,0,0.0,No
+Gopalganj,TreeCover_frac,increasing,0.0081,0.5455,30.0,2.6473,0.0017,Yes
+Gopalganj,UHI_degC,no trend,1.0,0.0,0.0,0,0.0,No
+Habiganj,AirTemp_degC,increasing,0.0081,0.6364,35.0,2.6469,0.086,Yes
+Habiganj,Dewpoint_degC,no trend,0.7555,0.0909,5.0,0.3114,0.008486,No
+Habiganj,Drought_Index,no trend,0.8763,-0.0545,-3.0,-0.1557,-0.00226,No
+Habiganj,EVI,increasing,0.0081,0.6364,35.0,2.6469,0.004575,Yes
+Habiganj,Fire_T21_K,decreasing,0.0293,-0.5273,-29.0,-2.1798,-0.4265,Yes
+Habiganj,JRC_Water_pct,no trend,1.0,0.0,0.0,0,0.0,No
+Habiganj,LST_degC,no trend,0.6404,-0.1273,-7.0,-0.4671,-0.051617,No
+Habiganj,MNDWI,decreasing,0.0127,-0.6,-33.0,-2.4912,-0.001,Yes
+Habiganj,NDBI,decreasing,0.043,-0.4909,-27.0,-2.0241,-0.001383,Yes
+Habiganj,NDVI,increasing,0.0051,0.6727,37.0,2.8026,0.00446,Yes
+Habiganj,PopDensity_per_km2,increasing,0.0008,0.7273,40.0,3.3361,0.059462,Yes
+Habiganj,Rainfall_mm,no trend,0.8763,-0.0545,-3.0,-0.1557,-6.30598,No
+Habiganj,SoilOC_g_per_kg,no trend,1.0,0.0,0.0,0,0.0,No
+Habiganj,TreeCover_frac,increasing,0.0081,0.5455,30.0,2.6473,0.001089,Yes
+Habiganj,UHI_degC,no trend,0.5846,-0.1455,-8.0,-0.5466,-0.025386,No
+Jamalpur,AirTemp_degC,no trend,0.0617,0.4545,25.0,1.8684,0.05462,No
+Jamalpur,Dewpoint_degC,no trend,1.0,0.0182,1.0,0.0,0.00255,No
+Jamalpur,Drought_Index,no trend,0.5334,-0.1636,-9.0,-0.6228,-0.016329,No
+Jamalpur,EVI,increasing,0.0195,0.5636,31.0,2.3355,0.0029,Yes
+Jamalpur,Fire_T21_K,decreasing,0.0195,-0.5636,-31.0,-2.3355,-1.1862,Yes
+Jamalpur,JRC_Water_pct,no trend,1.0,0.0,0.0,0,0.0,No
+Jamalpur,LST_degC,no trend,0.1195,-0.3818,-21.0,-1.557,-0.078971,No
+Jamalpur,MNDWI,no trend,0.8763,-0.0545,-3.0,-0.1557,-0.000125,No
+Jamalpur,NDBI,no trend,1.0,-0.0182,-1.0,0.0,-0.00022,No
+Jamalpur,NDVI,no trend,0.0617,0.4545,25.0,1.8684,0.002143,No
+Jamalpur,PopDensity_per_km2,increasing,0.0008,0.7273,40.0,3.3361,0.038775,Yes
+Jamalpur,Rainfall_mm,no trend,0.5334,-0.1636,-9.0,-0.6228,-35.468386,No
+Jamalpur,SoilOC_g_per_kg,no trend,1.0,0.0,0.0,0,0.0,No
+Jamalpur,TreeCover_frac,increasing,0.0081,0.5455,30.0,2.6473,0.008089,Yes
+Jamalpur,UHI_degC,no trend,0.2129,-0.3091,-17.0,-1.2456,-0.0278,No
+Jessore,AirTemp_degC,no trend,0.4363,0.2,11.0,0.7785,0.011157,No
+Jessore,Dewpoint_degC,no trend,0.7555,-0.0909,-5.0,-0.3114,-0.0067,No
+Jessore,Drought_Index,no trend,0.8763,-0.0545,-3.0,-0.1557,-0.00161,No
+Jessore,EVI,increasing,0.0081,0.6364,35.0,2.6469,0.003429,Yes
+Jessore,Fire_T21_K,no trend,0.0509,-0.4727,-26.0,-1.9522,-1.887867,No
+Jessore,JRC_Water_pct,no trend,1.0,0.0,0.0,0,0.0,No
+Jessore,LST_degC,no trend,0.0617,-0.4545,-25.0,-1.8684,-0.101544,No
+Jessore,MNDWI,no trend,0.8763,-0.0545,-3.0,-0.1557,-6.7e-05,No
+Jessore,NDBI,no trend,0.0868,-0.4182,-23.0,-1.7127,-0.002688,No
+Jessore,NDVI,no trend,0.2758,0.2727,15.0,1.0899,0.0009,No
+Jessore,PopDensity_per_km2,increasing,0.0008,0.7273,40.0,3.3361,0.0517,Yes
+Jessore,Rainfall_mm,no trend,0.8763,-0.0545,-3.0,-0.1557,-2.73563,No
+Jessore,SoilOC_g_per_kg,no trend,1.0,0.0,0.0,0,0.0,No
+Jessore,TreeCover_frac,increasing,0.0081,0.5455,30.0,2.6473,0.005922,Yes
+Jessore,UHI_degC,no trend,0.3491,-0.1636,-9.0,-0.9363,0.0,No
+Jhalokati,AirTemp_degC,no trend,0.1611,0.3455,19.0,1.4013,0.03632,No
+Jhalokati,Dewpoint_degC,no trend,1.0,-0.0182,-1.0,0.0,-0.004487,No
+Jhalokati,Drought_Index,no trend,0.8148,-0.0727,-4.0,-0.2343,-0.016943,No
+Jhalokati,EVI,increasing,0.0081,0.6364,35.0,2.6469,0.004757,Yes
+Jhalokati,Fire_T21_K,no trend,1.0,0.0,0.0,0,0.0,No
+Jhalokati,JRC_Water_pct,no trend,1.0,0.0,0.0,0,0.0,No
+Jhalokati,LST_degC,no trend,0.4363,-0.2,-11.0,-0.7785,-0.026433,No
+Jhalokati,MNDWI,no trend,0.8148,-0.0727,-4.0,-0.2343,-0.000517,No
+Jhalokati,NDBI,no trend,0.4363,-0.2,-11.0,-0.7785,-0.0014,No
+Jhalokati,NDVI,increasing,0.035,0.5091,28.0,2.1083,0.00275,Yes
+Jhalokati,PopDensity_per_km2,decreasing,0.0491,-0.4364,-24.0,-1.9674,-0.002333,Yes
+Jhalokati,Rainfall_mm,no trend,0.8763,-0.0545,-3.0,-0.1557,-37.169671,No
+Jhalokati,SoilOC_g_per_kg,no trend,1.0,0.0,0.0,0,0.0,No
+Jhalokati,TreeCover_frac,increasing,0.0081,0.5455,30.0,2.6473,0.002344,Yes
+Jhalokati,UHI_degC,no trend,1.0,0.0,0.0,0,0.0,No
+Jhenaidah,AirTemp_degC,no trend,0.2758,0.2727,15.0,1.0899,0.01815,No
+Jhenaidah,Dewpoint_degC,no trend,0.7555,-0.0909,-5.0,-0.3114,-0.010033,No
+Jhenaidah,Drought_Index,no trend,1.0,-0.0182,-1.0,0.0,-0.001275,No
+Jhenaidah,EVI,increasing,0.0195,0.5636,31.0,2.3355,0.00405,Yes
+Jhenaidah,Fire_T21_K,no trend,1.0,-0.0182,-1.0,0.0,-0.070222,No
+Jhenaidah,JRC_Water_pct,no trend,1.0,0.0,0.0,0,0.0,No
+Jhenaidah,LST_degC,no trend,0.0868,-0.4182,-23.0,-1.7127,-0.106957,No
+Jhenaidah,MNDWI,no trend,0.6404,0.1273,7.0,0.4671,0.00029,No
+Jhenaidah,NDBI,decreasing,0.0293,-0.5273,-29.0,-2.1798,-0.00263,Yes
+Jhenaidah,NDVI,no trend,0.2758,0.2727,15.0,1.0899,0.0023,No
+Jhenaidah,PopDensity_per_km2,increasing,0.0008,0.7273,40.0,3.3361,0.042783,Yes
+Jhenaidah,Rainfall_mm,no trend,1.0,-0.0182,-1.0,0.0,-1.981825,No
+Jhenaidah,SoilOC_g_per_kg,no trend,1.0,0.0,0.0,0,0.0,No
+Jhenaidah,TreeCover_frac,increasing,0.0081,0.5455,30.0,2.6473,0.0083,Yes
+Jhenaidah,UHI_degC,no trend,0.2684,-0.1455,-8.0,-1.1068,0.0,No
+Joypurhat,AirTemp_degC,no trend,0.0868,0.4182,23.0,1.7127,0.051529,No
+Joypurhat,Dewpoint_degC,no trend,0.2129,-0.3091,-17.0,-1.2456,-0.026813,No
+Joypurhat,Drought_Index,no trend,0.2129,-0.3091,-17.0,-1.2456,-0.0173,No
+Joypurhat,EVI,increasing,0.0023,0.7273,40.0,3.0454,0.003456,Yes
+Joypurhat,Fire_T21_K,no trend,1.0,0.0,0.0,0,0.0,No
+Joypurhat,JRC_Water_pct,no trend,1.0,0.0,0.0,0,0.0,No
+Joypurhat,LST_degC,no trend,0.0868,-0.4182,-23.0,-1.7127,-0.084,No
+Joypurhat,MNDWI,no trend,0.7555,-0.0909,-5.0,-0.3114,-0.00022,No
+Joypurhat,NDBI,no trend,0.7555,-0.0909,-5.0,-0.3114,-0.000412,No
+Joypurhat,NDVI,no trend,0.1195,0.3818,21.0,1.557,0.00185,No
+Joypurhat,PopDensity_per_km2,increasing,0.0008,0.7273,40.0,3.3361,0.028837,Yes
+Joypurhat,Rainfall_mm,no trend,0.2129,-0.3091,-17.0,-1.2456,-32.21415,No
+Joypurhat,SoilOC_g_per_kg,no trend,1.0,0.0,0.0,0,0.0,No
+Joypurhat,TreeCover_frac,increasing,0.0081,0.5455,30.0,2.6473,0.007311,Yes
+Joypurhat,UHI_degC,no trend,0.4825,-0.1273,-7.0,-0.7022,0.0,No
+Khagrachhari,AirTemp_degC,increasing,0.0195,0.5636,31.0,2.3355,0.05996,Yes
+Khagrachhari,Dewpoint_degC,no trend,0.8763,0.0545,3.0,0.1557,0.0037,No
+Khagrachhari,Drought_Index,no trend,0.8763,-0.0545,-3.0,-0.1557,-0.005429,No
+Khagrachhari,EVI,no trend,0.5334,-0.1636,-9.0,-0.6228,-0.000467,No
+Khagrachhari,Fire_T21_K,no trend,0.3502,0.2364,13.0,0.9342,0.3788,No
+Khagrachhari,JRC_Water_pct,no trend,1.0,0.0,0.0,0,0.0,No
+Khagrachhari,LST_degC,no trend,0.8763,-0.0545,-3.0,-0.1557,-0.0289,No
+Khagrachhari,MNDWI,decreasing,0.0293,-0.5273,-29.0,-2.1798,-0.00108,Yes
+Khagrachhari,NDBI,no trend,0.3502,0.2364,13.0,0.9342,0.00261,No
+Khagrachhari,NDVI,no trend,0.9378,-0.0364,-2.0,-0.0781,-0.0001,No
+Khagrachhari,PopDensity_per_km2,increasing,0.0008,0.7273,40.0,3.3361,0.0153,Yes
+Khagrachhari,Rainfall_mm,no trend,0.8763,-0.0545,-3.0,-0.1557,-17.495157,No
+Khagrachhari,SoilOC_g_per_kg,no trend,1.0,0.0,0.0,0,0.0,No
+Khagrachhari,TreeCover_frac,decreasing,0.0081,-0.5455,-30.0,-2.6473,-0.000289,Yes
+Khagrachhari,UHI_degC,no trend,0.8412,0.0545,3.0,0.2003,0.0,No
+Khulna,AirTemp_degC,no trend,0.3502,0.2364,13.0,0.9342,0.01977,No
+Khulna,Dewpoint_degC,no trend,0.7555,-0.0909,-5.0,-0.3114,-0.012688,No
+Khulna,Drought_Index,no trend,1.0,-0.0182,-1.0,0.0,-0.00258,No
+Khulna,EVI,increasing,0.0011,0.7818,43.0,3.2697,0.003688,Yes
+Khulna,Fire_T21_K,no trend,0.9372,0.0364,2.0,0.0787,0.0,No
+Khulna,JRC_Water_pct,no trend,1.0,0.0,0.0,0,0.0,No
+Khulna,LST_degC,no trend,0.2129,-0.3091,-17.0,-1.2456,-0.038389,No
+Khulna,MNDWI,no trend,0.2129,-0.3091,-17.0,-1.2456,-0.000467,No
+Khulna,NDBI,no trend,0.2129,-0.3091,-17.0,-1.2456,-0.000956,No
+Khulna,NDVI,increasing,0.0293,0.5273,29.0,2.1798,0.0029,Yes
+Khulna,PopDensity_per_km2,decreasing,0.0209,-0.5091,-28.0,-2.3096,-0.0036,Yes
+Khulna,Rainfall_mm,no trend,1.0,-0.0182,-1.0,0.0,-5.01576,No
+Khulna,SoilOC_g_per_kg,no trend,1.0,0.0,0.0,0,0.0,No
+Khulna,TreeCover_frac,increasing,0.0081,0.5455,30.0,2.6473,0.003322,Yes
+Khulna,UHI_degC,decreasing,0.0094,-0.6182,-34.0,-2.5981,-0.1812,Yes
+Kishoreganj,AirTemp_degC,increasing,0.0127,0.6,33.0,2.4912,0.0765,Yes
+Kishoreganj,Dewpoint_degC,no trend,0.8763,0.0545,3.0,0.1557,0.01305,No
+Kishoreganj,Drought_Index,no trend,0.4363,-0.2,-11.0,-0.7785,-0.00364,No
+Kishoreganj,EVI,increasing,0.0018,0.7455,41.0,3.114,0.0045,Yes
+Kishoreganj,Fire_T21_K,no trend,0.6353,0.0727,4.0,0.4743,0.0,No
+Kishoreganj,JRC_Water_pct,no trend,1.0,0.0,0.0,0,0.0,No
+Kishoreganj,LST_degC,no trend,0.8763,-0.0545,-3.0,-0.1557,-0.007789,No
+Kishoreganj,MNDWI,decreasing,0.0293,-0.5273,-29.0,-2.1798,-0.002375,Yes
+Kishoreganj,NDBI,no trend,0.2129,-0.3091,-17.0,-1.2456,-0.001433,No
+Kishoreganj,NDVI,increasing,0.0127,0.6,33.0,2.4912,0.00504,Yes
+Kishoreganj,PopDensity_per_km2,increasing,0.0008,0.7273,40.0,3.3361,0.06187,Yes
+Kishoreganj,Rainfall_mm,no trend,0.4363,-0.2,-11.0,-0.7785,-9.02791,No
+Kishoreganj,SoilOC_g_per_kg,no trend,1.0,0.0,0.0,0,0.0,No
+Kishoreganj,TreeCover_frac,increasing,0.0081,0.5455,30.0,2.6473,0.002867,Yes
+Kishoreganj,UHI_degC,increasing,0.0293,0.5273,29.0,2.1798,0.19294,Yes
+Kurigram,AirTemp_degC,no trend,0.1195,0.3818,21.0,1.557,0.06415,No
+Kurigram,Dewpoint_degC,no trend,0.8763,0.0545,3.0,0.1557,0.007789,No
+Kurigram,Drought_Index,no trend,0.2758,-0.2727,-15.0,-1.0899,-0.019644,No
+Kurigram,EVI,increasing,0.0031,0.7091,39.0,2.9583,0.003267,Yes
+Kurigram,Fire_T21_K,no trend,0.2758,-0.2727,-15.0,-1.0899,-0.712114,No
+Kurigram,JRC_Water_pct,no trend,1.0,0.0,0.0,0,0.0,No
+Kurigram,LST_degC,decreasing,0.043,-0.4909,-27.0,-2.0241,-0.083114,Yes
+Kurigram,MNDWI,no trend,0.7555,0.0909,5.0,0.3114,0.00045,No
+Kurigram,NDBI,no trend,0.5334,-0.1636,-9.0,-0.6228,-0.000756,No
+Kurigram,NDVI,no trend,0.0868,0.4182,23.0,1.7127,0.00388,No
+Kurigram,PopDensity_per_km2,increasing,0.0008,0.7273,40.0,3.3361,0.0595,Yes
+Kurigram,Rainfall_mm,no trend,0.3502,-0.2364,-13.0,-0.9342,-53.514111,No
+Kurigram,SoilOC_g_per_kg,no trend,1.0,0.0,0.0,0,0.0,No
+Kurigram,TreeCover_frac,increasing,0.0081,0.5455,30.0,2.6473,0.006956,Yes
+Kurigram,UHI_degC,decreasing,0.043,-0.4909,-27.0,-2.0241,-0.054689,Yes
+Kushtia,AirTemp_degC,no trend,0.1611,0.3455,19.0,1.4013,0.026429,No
+Kushtia,Dewpoint_degC,no trend,0.5334,-0.1636,-9.0,-0.6228,-0.01324,No
+Kushtia,Drought_Index,no trend,0.7555,0.0909,5.0,0.3114,0.00295,No
+Kushtia,EVI,increasing,0.0195,0.5636,31.0,2.3355,0.0033,Yes
+Kushtia,Fire_T21_K,no trend,1.0,-0.0182,-1.0,0.0,-0.11575,No
+Kushtia,JRC_Water_pct,no trend,1.0,0.0,0.0,0,0.0,No
+Kushtia,LST_degC,no trend,0.0868,-0.4182,-23.0,-1.7127,-0.11795,No
+Kushtia,MNDWI,no trend,0.9372,0.0364,2.0,0.0787,0.0,No
+Kushtia,NDBI,no trend,0.1195,-0.3818,-21.0,-1.557,-0.002025,No
+Kushtia,NDVI,no trend,0.2129,0.3091,17.0,1.2456,0.002613,No
+Kushtia,PopDensity_per_km2,increasing,0.0008,0.7273,40.0,3.3361,0.056575,Yes
+Kushtia,Rainfall_mm,no trend,0.7555,0.0909,5.0,0.3114,4.7594,No
+Kushtia,SoilOC_g_per_kg,no trend,1.0,0.0,0.0,0,0.0,No
+Kushtia,TreeCover_frac,increasing,0.0081,0.5455,30.0,2.6473,0.008467,Yes
+Kushtia,UHI_degC,no trend,0.0617,-0.4545,-25.0,-1.8684,-0.064512,No
+Lakshmipur,AirTemp_degC,increasing,0.043,0.4909,27.0,2.0241,0.059975,Yes
+Lakshmipur,Dewpoint_degC,no trend,1.0,0.0182,1.0,0.0,0.00185,No
+Lakshmipur,Drought_Index,no trend,0.7555,-0.0909,-5.0,-0.3114,-0.0144,No
+Lakshmipur,EVI,no trend,0.4363,0.2,11.0,0.7785,0.000833,No
+Lakshmipur,Fire_T21_K,no trend,1.0,0.0,0.0,0,0.0,No
+Lakshmipur,JRC_Water_pct,no trend,1.0,0.0,0.0,0,0.0,No
+Lakshmipur,LST_degC,no trend,0.1195,-0.3818,-21.0,-1.557,-0.07398,No
+Lakshmipur,MNDWI,no trend,0.8763,0.0545,3.0,0.1557,0.000167,No
+Lakshmipur,NDBI,no trend,0.0868,-0.4182,-23.0,-1.7127,-0.00232,No
+Lakshmipur,NDVI,no trend,0.7555,0.0909,5.0,0.3114,0.000367,No
+Lakshmipur,PopDensity_per_km2,increasing,0.0008,0.7273,40.0,3.3361,0.090725,Yes
+Lakshmipur,Rainfall_mm,no trend,0.7555,-0.0909,-5.0,-0.3114,-42.356933,No
+Lakshmipur,SoilOC_g_per_kg,no trend,1.0,0.0,0.0,0,0.0,No
+Lakshmipur,TreeCover_frac,increasing,0.0081,0.5455,30.0,2.6473,0.002356,Yes
+Lakshmipur,UHI_degC,no trend,0.4238,-0.2,-11.0,-0.7998,-0.006089,No
+Lalmonirhat,AirTemp_degC,no trend,0.1195,0.3818,21.0,1.557,0.054,No
+Lalmonirhat,Dewpoint_degC,no trend,0.7555,-0.0909,-5.0,-0.3114,-0.009025,No
+Lalmonirhat,Drought_Index,no trend,0.2758,-0.2727,-15.0,-1.0899,-0.021925,No
+Lalmonirhat,EVI,increasing,0.043,0.4909,27.0,2.0241,0.003675,Yes
+Lalmonirhat,Fire_T21_K,no trend,0.4786,-0.1818,-10.0,-0.7086,-1.2956,No
+Lalmonirhat,JRC_Water_pct,no trend,1.0,0.0,0.0,0,0.0,No
+Lalmonirhat,LST_degC,no trend,0.1611,-0.3455,-19.0,-1.4013,-0.085886,No
+Lalmonirhat,MNDWI,no trend,0.6404,0.1273,7.0,0.4671,0.00044,No
+Lalmonirhat,NDBI,no trend,0.2758,-0.2727,-15.0,-1.0899,-0.0019,No
+Lalmonirhat,NDVI,no trend,0.3502,0.2364,13.0,0.9342,0.002329,No
+Lalmonirhat,PopDensity_per_km2,increasing,0.0008,0.7273,40.0,3.3361,0.050475,Yes
+Lalmonirhat,Rainfall_mm,no trend,0.2758,-0.2727,-15.0,-1.0899,-65.597863,No
+Lalmonirhat,SoilOC_g_per_kg,no trend,1.0,0.0,0.0,0,0.0,No
+Lalmonirhat,TreeCover_frac,increasing,0.0081,0.5455,30.0,2.6473,0.009311,Yes
+Lalmonirhat,UHI_degC,no trend,0.2129,-0.3091,-17.0,-1.2456,-0.06874,No
+Madaripur,AirTemp_degC,no trend,0.1611,0.3455,19.0,1.4013,0.035225,No
+Madaripur,Dewpoint_degC,no trend,0.8763,-0.0545,-3.0,-0.1557,-0.003067,No
+Madaripur,Drought_Index,no trend,0.6404,-0.1273,-7.0,-0.4671,-0.008,No
+Madaripur,EVI,no trend,0.0868,0.4182,23.0,1.7127,0.003125,No
+Madaripur,Fire_T21_K,no trend,1.0,-0.0182,-1.0,0.0,0.0,No
+Madaripur,JRC_Water_pct,no trend,1.0,0.0,0.0,0,0.0,No
+Madaripur,LST_degC,decreasing,0.0293,-0.5273,-29.0,-2.1798,-0.119463,Yes
+Madaripur,MNDWI,no trend,0.8148,-0.0727,-4.0,-0.2343,-0.000378,No
+Madaripur,NDBI,no trend,0.0617,-0.4545,-25.0,-1.8684,-0.00128,No
+Madaripur,NDVI,no trend,0.2129,0.3091,17.0,1.2456,0.002129,No
+Madaripur,PopDensity_per_km2,increasing,0.0016,0.6909,38.0,3.165,0.007,Yes
+Madaripur,Rainfall_mm,no trend,0.6404,-0.1273,-7.0,-0.4671,-16.629775,No
+Madaripur,SoilOC_g_per_kg,no trend,1.0,0.0,0.0,0,0.0,No
+Madaripur,TreeCover_frac,increasing,0.0081,0.5455,30.0,2.6473,0.001811,Yes
+Madaripur,UHI_degC,increasing,0.0293,0.5273,29.0,2.1798,0.100067,Yes
+Magura,AirTemp_degC,no trend,0.2758,0.2727,15.0,1.0899,0.0241,No
+Magura,Dewpoint_degC,no trend,0.8763,-0.0545,-3.0,-0.1557,-0.0077,No
+Magura,Drought_Index,no trend,0.8763,-0.0545,-3.0,-0.1557,-0.00425,No
+Magura,EVI,increasing,0.035,0.5091,28.0,2.1083,0.004,Yes
+Magura,Fire_T21_K,no trend,0.6313,-0.1273,-7.0,-0.4799,-0.402987,No
+Magura,JRC_Water_pct,no trend,1.0,0.0,0.0,0,0.0,No
+Magura,LST_degC,decreasing,0.0195,-0.5636,-31.0,-2.3355,-0.1329,Yes
+Magura,MNDWI,no trend,1.0,-0.0182,-1.0,0.0,-5e-05,No
+Magura,NDBI,no trend,0.0617,-0.4545,-25.0,-1.8684,-0.0017,No
+Magura,NDVI,no trend,0.2129,0.3091,17.0,1.2456,0.00236,No
+Magura,PopDensity_per_km2,increasing,0.0008,0.7273,40.0,3.3361,0.043588,Yes
+Magura,Rainfall_mm,no trend,0.8763,-0.0545,-3.0,-0.1557,-7.526875,No
+Magura,SoilOC_g_per_kg,no trend,1.0,0.0,0.0,0,0.0,No
+Magura,TreeCover_frac,increasing,0.0081,0.5455,30.0,2.6473,0.0046,Yes
+Magura,UHI_degC,decreasing,0.0491,-0.4364,-24.0,-1.9674,-0.097862,Yes
+Manikganj,AirTemp_degC,no trend,0.1611,0.3455,19.0,1.4013,0.046025,No
+Manikganj,Dewpoint_degC,no trend,0.8763,0.0545,3.0,0.1557,0.0069,No
+Manikganj,Drought_Index,no trend,0.7555,0.0909,5.0,0.3114,0.004786,No
+Manikganj,EVI,increasing,0.0293,0.5273,29.0,2.1798,0.003775,Yes
+Manikganj,Fire_T21_K,no trend,0.1195,-0.3818,-21.0,-1.557,-0.6138,No
+Manikganj,JRC_Water_pct,no trend,1.0,0.0,0.0,0,0.0,No
+Manikganj,LST_degC,no trend,0.1611,-0.3455,-19.0,-1.4013,-0.074043,No
+Manikganj,MNDWI,no trend,0.1611,-0.3455,-19.0,-1.4013,-0.000586,No
+Manikganj,NDBI,no trend,0.3502,-0.2364,-13.0,-0.9342,-0.0008,No
+Manikganj,NDVI,no trend,0.2129,0.3091,17.0,1.2456,0.00224,No
+Manikganj,PopDensity_per_km2,increasing,0.0008,0.7273,40.0,3.3361,0.036683,Yes
+Manikganj,Rainfall_mm,no trend,0.7555,0.0909,5.0,0.3114,9.818957,No
+Manikganj,SoilOC_g_per_kg,no trend,1.0,0.0,0.0,0,0.0,No
+Manikganj,TreeCover_frac,increasing,0.0081,0.5455,30.0,2.6473,0.004344,Yes
+Manikganj,UHI_degC,no trend,0.1611,0.3455,19.0,1.4013,0.0436,No
+Maulvibazar,AirTemp_degC,increasing,0.0051,0.6727,37.0,2.8026,0.076814,Yes
+Maulvibazar,Dewpoint_degC,no trend,0.6404,0.1273,7.0,0.4671,0.018275,No
+Maulvibazar,Drought_Index,no trend,1.0,0.0182,1.0,0.0,0.001856,No
+Maulvibazar,EVI,increasing,0.01,0.6182,34.0,2.5769,0.00402,Yes
+Maulvibazar,Fire_T21_K,no trend,0.0868,0.4182,23.0,1.7127,0.99905,No
+Maulvibazar,JRC_Water_pct,no trend,1.0,0.0,0.0,0,0.0,No
+Maulvibazar,LST_degC,no trend,0.3502,-0.2364,-13.0,-0.9342,-0.0553,No
+Maulvibazar,MNDWI,no trend,0.0868,-0.4182,-23.0,-1.7127,-0.0013,No
+Maulvibazar,NDBI,no trend,1.0,0.0182,1.0,0.0,0.0002,No
+Maulvibazar,NDVI,increasing,0.0195,0.5636,31.0,2.3355,0.004286,Yes
+Maulvibazar,PopDensity_per_km2,increasing,0.0008,0.7273,40.0,3.3361,0.055375,Yes
+Maulvibazar,Rainfall_mm,no trend,1.0,0.0182,1.0,0.0,6.279678,No
+Maulvibazar,SoilOC_g_per_kg,no trend,1.0,0.0,0.0,0,0.0,No
+Maulvibazar,TreeCover_frac,increasing,0.0081,0.5455,30.0,2.6473,0.000889,Yes
+Maulvibazar,UHI_degC,no trend,0.4363,0.2,11.0,0.7785,0.048414,No
+Meherpur,AirTemp_degC,no trend,0.4363,0.2,11.0,0.7785,0.0186,No
+Meherpur,Dewpoint_degC,no trend,0.4363,-0.2,-11.0,-0.7785,-0.030925,No
+Meherpur,Drought_Index,no trend,0.6404,-0.1273,-7.0,-0.4671,-0.007544,No
+Meherpur,EVI,increasing,0.0195,0.5636,31.0,2.3355,0.002629,Yes
+Meherpur,Fire_T21_K,no trend,0.3372,0.2364,13.0,0.9597,1.1915,No
+Meherpur,JRC_Water_pct,no trend,1.0,0.0,0.0,0,0.0,No
+Meherpur,LST_degC,no trend,0.1195,-0.3818,-21.0,-1.557,-0.1328,No
+Meherpur,MNDWI,no trend,1.0,0.0182,1.0,0.0,2e-05,No
+Meherpur,NDBI,decreasing,0.0293,-0.5273,-29.0,-2.1798,-0.002933,Yes
+Meherpur,NDVI,no trend,0.1611,0.3455,19.0,1.4013,0.002283,No
+Meherpur,PopDensity_per_km2,increasing,0.0008,0.7273,40.0,3.3361,0.043867,Yes
+Meherpur,Rainfall_mm,no trend,0.6404,-0.1273,-7.0,-0.4671,-11.806478,No
+Meherpur,SoilOC_g_per_kg,no trend,1.0,0.0,0.0,0,0.0,No
+Meherpur,TreeCover_frac,increasing,0.0081,0.5455,30.0,2.6473,0.0078,Yes
+Meherpur,UHI_degC,no trend,0.2684,-0.1455,-8.0,-1.1068,0.0,No
+Munshiganj,AirTemp_degC,no trend,0.0868,0.4182,23.0,1.7127,0.051933,No
+Munshiganj,Dewpoint_degC,no trend,1.0,0.0182,1.0,0.0,0.0016,No
+Munshiganj,Drought_Index,no trend,0.5334,-0.1636,-9.0,-0.6228,-0.003133,No
+Munshiganj,EVI,no trend,0.2758,-0.2727,-15.0,-1.0899,-0.001525,No
+Munshiganj,Fire_T21_K,no trend,0.0725,0.4364,24.0,1.796,0.89475,No
+Munshiganj,JRC_Water_pct,no trend,1.0,0.0,0.0,0,0.0,No
+Munshiganj,LST_degC,no trend,0.3502,-0.2364,-13.0,-0.9342,-0.06285,No
+Munshiganj,MNDWI,no trend,0.5334,-0.1636,-9.0,-0.6228,-0.000556,No
+Munshiganj,NDBI,no trend,1.0,0.0182,1.0,0.0,0.0001,No
+Munshiganj,NDVI,no trend,0.1195,-0.3818,-21.0,-1.557,-0.00285,No
+Munshiganj,PopDensity_per_km2,increasing,0.0008,0.7273,40.0,3.3361,0.0975,Yes
+Munshiganj,Rainfall_mm,no trend,0.5334,-0.1636,-9.0,-0.6228,-6.94885,No
+Munshiganj,SoilOC_g_per_kg,no trend,1.0,0.0,0.0,0,0.0,No
+Munshiganj,TreeCover_frac,increasing,0.0081,0.5455,30.0,2.6473,0.001833,Yes
+Munshiganj,UHI_degC,no trend,0.7555,0.0909,5.0,0.3114,0.028583,No
+Mymensingh,AirTemp_degC,increasing,0.043,0.4909,27.0,2.0241,0.069475,Yes
+Mymensingh,Dewpoint_degC,no trend,0.7555,0.0909,5.0,0.3114,0.00946,No
+Mymensingh,Drought_Index,no trend,0.2758,-0.2727,-15.0,-1.0899,-0.010414,No
+Mymensingh,EVI,no trend,0.0868,0.4182,23.0,1.7127,0.002033,No
+Mymensingh,Fire_T21_K,no trend,1.0,-0.0182,-1.0,0.0,-0.068529,No
+Mymensingh,JRC_Water_pct,no trend,1.0,0.0,0.0,0,0.0,No
+Mymensingh,LST_degC,no trend,0.2758,-0.2727,-15.0,-1.0899,-0.031471,No
+Mymensingh,MNDWI,no trend,0.8763,0.0545,3.0,0.1557,0.000275,No
+Mymensingh,NDBI,no trend,0.5846,-0.1455,-8.0,-0.5466,-0.000671,No
+Mymensingh,NDVI,no trend,0.3904,0.2182,12.0,0.859,0.001714,No
+Mymensingh,PopDensity_per_km2,increasing,0.0008,0.7273,40.0,3.3361,0.0622,Yes
+Mymensingh,Rainfall_mm,no trend,0.2758,-0.2727,-15.0,-1.0899,-25.080025,No
+Mymensingh,SoilOC_g_per_kg,no trend,1.0,0.0,0.0,0,0.0,No
+Mymensingh,TreeCover_frac,increasing,0.0081,0.5455,30.0,2.6473,0.008422,Yes
+Mymensingh,UHI_degC,no trend,0.6962,0.1091,6.0,0.3904,0.0514,No
+Naogaon,AirTemp_degC,no trend,0.0868,0.4182,23.0,1.7127,0.040443,No
+Naogaon,Dewpoint_degC,no trend,0.1611,-0.3455,-19.0,-1.4013,-0.027225,No
+Naogaon,Drought_Index,no trend,0.3502,-0.2364,-13.0,-0.9342,-0.008188,No
+Naogaon,EVI,increasing,0.0081,0.6364,35.0,2.6469,0.00448,Yes
+Naogaon,Fire_T21_K,no trend,0.6404,-0.1273,-7.0,-0.4671,-0.167175,No
+Naogaon,JRC_Water_pct,no trend,1.0,0.0,0.0,0,0.0,No
+Naogaon,LST_degC,no trend,0.1611,-0.3455,-19.0,-1.4013,-0.08938,No
+Naogaon,MNDWI,no trend,0.3502,0.2364,13.0,0.9342,0.0012,No
+Naogaon,NDBI,no trend,0.1611,-0.3455,-19.0,-1.4013,-0.003357,No
+Naogaon,NDVI,increasing,0.0081,0.6364,35.0,2.6469,0.004256,Yes
+Naogaon,PopDensity_per_km2,increasing,0.0008,0.7273,40.0,3.3361,0.02799,Yes
+Naogaon,Rainfall_mm,no trend,0.3502,-0.2364,-13.0,-0.9342,-13.4056,No
+Naogaon,SoilOC_g_per_kg,no trend,1.0,0.0,0.0,0,0.0,No
+Naogaon,TreeCover_frac,increasing,0.0081,0.5455,30.0,2.6473,0.0054,Yes
+Naogaon,UHI_degC,decreasing,0.0059,-0.6545,-36.0,-2.7555,-0.2786,Yes
+Narail,AirTemp_degC,no trend,0.2758,0.2727,15.0,1.0899,0.02045,No
+Narail,Dewpoint_degC,no trend,0.7555,-0.0909,-5.0,-0.3114,-0.012517,No
+Narail,Drought_Index,no trend,0.6404,-0.1273,-7.0,-0.4671,-0.00828,No
+Narail,EVI,increasing,0.043,0.4909,27.0,2.0241,0.002833,Yes
+Narail,Fire_T21_K,no trend,0.4363,-0.2,-11.0,-0.7785,-0.290333,No
+Narail,JRC_Water_pct,no trend,1.0,0.0,0.0,0,0.0,No
+Narail,LST_degC,decreasing,0.043,-0.4909,-27.0,-2.0241,-0.11774,Yes
+Narail,MNDWI,no trend,0.8763,0.0545,3.0,0.1557,0.000175,No
+Narail,NDBI,decreasing,0.0127,-0.6,-33.0,-2.4912,-0.001317,Yes
+Narail,NDVI,no trend,1.0,0.0182,1.0,0.0,6.7e-05,No
+Narail,PopDensity_per_km2,increasing,0.0008,0.7273,40.0,3.3361,0.0108,Yes
+Narail,Rainfall_mm,no trend,0.6404,-0.1273,-7.0,-0.4671,-14.7683,No
+Narail,SoilOC_g_per_kg,no trend,1.0,0.0,0.0,0,0.0,No
+Narail,TreeCover_frac,increasing,0.0081,0.5455,30.0,2.6473,0.002711,Yes
+Narail,UHI_degC,no trend,1.0,0.0,0.0,0,0.0,No
+Narayanganj,AirTemp_degC,no trend,0.1195,0.3818,21.0,1.557,0.05899,No
+Narayanganj,Dewpoint_degC,no trend,1.0,-0.0182,-1.0,0.0,-0.003283,No
+Narayanganj,Drought_Index,no trend,0.6404,-0.1273,-7.0,-0.4671,-0.004167,No
+Narayanganj,EVI,no trend,0.7555,-0.0909,-5.0,-0.3114,-0.0006,No
+Narayanganj,Fire_T21_K,no trend,0.0617,-0.4545,-25.0,-1.8684,-0.733875,No
+Narayanganj,JRC_Water_pct,no trend,1.0,0.0,0.0,0,0.0,No
+Narayanganj,LST_degC,no trend,0.6404,-0.1273,-7.0,-0.4671,-0.04015,No
+Narayanganj,MNDWI,decreasing,0.0051,-0.6727,-37.0,-2.8026,-0.0016,Yes
+Narayanganj,NDBI,no trend,0.8763,0.0545,3.0,0.1557,0.000425,No
+Narayanganj,NDVI,no trend,0.4363,-0.2,-11.0,-0.7785,-0.0014,No
+Narayanganj,PopDensity_per_km2,increasing,0.0008,0.7273,40.0,3.3361,0.676067,Yes
+Narayanganj,Rainfall_mm,no trend,0.6404,-0.1273,-7.0,-0.4671,-9.444733,No
+Narayanganj,SoilOC_g_per_kg,no trend,1.0,0.0,0.0,0,0.0,No
+Narayanganj,TreeCover_frac,increasing,0.0081,0.5455,30.0,2.6473,0.0056,Yes
+Narayanganj,UHI_degC,no trend,0.1611,-0.3455,-19.0,-1.4013,-0.0244,No
+Narsingdi,AirTemp_degC,increasing,0.0293,0.5273,29.0,2.1798,0.07037,Yes
+Narsingdi,Dewpoint_degC,no trend,1.0,0.0182,1.0,0.0,0.003217,No
+Narsingdi,Drought_Index,no trend,0.7555,-0.0909,-5.0,-0.3114,-0.004,No
+Narsingdi,EVI,increasing,0.0018,0.7455,41.0,3.114,0.0034,Yes
+Narsingdi,Fire_T21_K,no trend,0.9378,0.0364,2.0,0.0781,0.029033,No
+Narsingdi,JRC_Water_pct,no trend,1.0,0.0,0.0,0,0.0,No
+Narsingdi,LST_degC,no trend,0.5334,-0.1636,-9.0,-0.6228,-0.0429,No
+Narsingdi,MNDWI,no trend,0.0868,-0.4182,-23.0,-1.7127,-0.000811,No
+Narsingdi,NDBI,no trend,0.2758,-0.2727,-15.0,-1.0899,-0.001175,No
+Narsingdi,NDVI,no trend,0.0617,0.4545,25.0,1.8684,0.002875,No
+Narsingdi,PopDensity_per_km2,increasing,0.0008,0.7273,40.0,3.3361,0.16675,Yes
+Narsingdi,Rainfall_mm,no trend,0.7555,-0.0909,-5.0,-0.3114,-8.64296,No
+Narsingdi,SoilOC_g_per_kg,no trend,1.0,0.0,0.0,0,0.0,No
+Narsingdi,TreeCover_frac,increasing,0.0081,0.5455,30.0,2.6473,0.001644,Yes
+Narsingdi,UHI_degC,no trend,1.0,0.0,0.0,0,0.0,No
+Natore,AirTemp_degC,no trend,0.0868,0.4182,23.0,1.7127,0.037614,No
+Natore,Dewpoint_degC,no trend,0.2129,-0.3091,-17.0,-1.2456,-0.021925,No
+Natore,Drought_Index,no trend,0.7555,-0.0909,-5.0,-0.3114,-0.007744,No
+Natore,EVI,no trend,0.1195,0.3818,21.0,1.557,0.002712,No
+Natore,Fire_T21_K,no trend,0.3502,0.2364,13.0,0.9342,0.266629,No
+Natore,JRC_Water_pct,no trend,1.0,0.0,0.0,0,0.0,No
+Natore,LST_degC,no trend,0.1195,-0.3818,-21.0,-1.557,-0.076675,No
+Natore,MNDWI,no trend,1.0,-0.0182,-1.0,0.0,-0.0001,No
+Natore,NDBI,no trend,0.2758,-0.2727,-15.0,-1.0899,-0.00195,No
+Natore,NDVI,no trend,0.1611,0.3455,19.0,1.4013,0.002667,No
+Natore,PopDensity_per_km2,increasing,0.0008,0.7273,40.0,3.3361,0.05055,Yes
+Natore,Rainfall_mm,no trend,0.7555,-0.0909,-5.0,-0.3114,-12.6703,No
+Natore,SoilOC_g_per_kg,no trend,1.0,0.0,0.0,0,0.0,No
+Natore,TreeCover_frac,increasing,0.0081,0.5455,30.0,2.6473,0.006933,Yes
+Natore,UHI_degC,no trend,0.6404,-0.1273,-7.0,-0.4671,-0.0218,No
+Nawabganj,AirTemp_degC,no trend,0.1611,0.3455,19.0,1.4013,0.0214,No
+Nawabganj,Dewpoint_degC,no trend,0.0617,-0.4545,-25.0,-1.8684,-0.035813,No
+Nawabganj,Drought_Index,no trend,0.5334,-0.1636,-9.0,-0.6228,-0.013025,No
+Nawabganj,EVI,no trend,0.2129,0.3091,17.0,1.2456,0.0028,No
+Nawabganj,Fire_T21_K,no trend,0.7555,0.0909,5.0,0.3114,0.066414,No
+Nawabganj,JRC_Water_pct,no trend,1.0,0.0,0.0,0,0.0,No
+Nawabganj,LST_degC,no trend,0.0617,-0.4545,-25.0,-1.8684,-0.1252,No
+Nawabganj,MNDWI,no trend,0.0617,0.4545,25.0,1.8684,0.00146,No
+Nawabganj,NDBI,no trend,0.1195,-0.3818,-21.0,-1.557,-0.00332,No
+Nawabganj,NDVI,no trend,0.3502,0.2364,13.0,0.9342,0.0018,No
+Nawabganj,PopDensity_per_km2,increasing,0.0008,0.7273,40.0,3.3361,0.069038,Yes
+Nawabganj,Rainfall_mm,no trend,0.5334,-0.1636,-9.0,-0.6228,-19.399462,No
+Nawabganj,SoilOC_g_per_kg,no trend,1.0,0.0,0.0,0,0.0,No
+Nawabganj,TreeCover_frac,increasing,0.0081,0.5455,30.0,2.6473,0.004711,Yes
+Nawabganj,UHI_degC,no trend,0.4363,-0.2,-11.0,-0.7785,-0.058867,No
+Netrakona,AirTemp_degC,increasing,0.0127,0.6,33.0,2.4912,0.072333,Yes
+Netrakona,Dewpoint_degC,no trend,0.5334,0.1636,9.0,0.6228,0.013567,No
+Netrakona,Drought_Index,no trend,0.5334,-0.1636,-9.0,-0.6228,-0.00675,No
+Netrakona,EVI,increasing,0.0195,0.5636,31.0,2.3355,0.0032,Yes
+Netrakona,Fire_T21_K,decreasing,0.0031,-0.6727,-37.0,-2.9559,-1146.133333,Yes
+Netrakona,JRC_Water_pct,no trend,1.0,0.0,0.0,0,0.0,No
+Netrakona,LST_degC,no trend,0.5334,-0.1636,-9.0,-0.6228,-0.0291,No
+Netrakona,MNDWI,no trend,0.2129,-0.3091,-17.0,-1.2456,-0.001189,No
+Netrakona,NDBI,no trend,0.6404,-0.1273,-7.0,-0.4671,-0.00075,No
+Netrakona,NDVI,no trend,0.1379,0.3636,20.0,1.4837,0.0035,No
+Netrakona,PopDensity_per_km2,increasing,0.0008,0.7273,40.0,3.3361,0.037983,Yes
+Netrakona,Rainfall_mm,no trend,0.5334,-0.1636,-9.0,-0.6228,-24.2394,No
+Netrakona,SoilOC_g_per_kg,no trend,1.0,0.0,0.0,0,0.0,No
+Netrakona,TreeCover_frac,increasing,0.0081,0.5455,30.0,2.6473,0.000967,Yes
+Netrakona,UHI_degC,no trend,0.7555,-0.0909,-5.0,-0.3114,-0.019338,No
+Nilphamari,AirTemp_degC,no trend,0.1611,0.3455,19.0,1.4013,0.048175,No
+Nilphamari,Dewpoint_degC,no trend,0.4363,-0.2,-11.0,-0.7785,-0.01646,No
+Nilphamari,Drought_Index,no trend,0.2758,-0.2727,-15.0,-1.0899,-0.019167,No
+Nilphamari,EVI,increasing,0.0127,0.6,33.0,2.4912,0.00335,Yes
+Nilphamari,Fire_T21_K,no trend,0.1611,-0.3455,-19.0,-1.4013,-1.114767,No
+Nilphamari,JRC_Water_pct,no trend,1.0,0.0,0.0,0,0.0,No
+Nilphamari,LST_degC,no trend,0.0617,-0.4545,-25.0,-1.8684,-0.071229,No
+Nilphamari,MNDWI,no trend,0.7555,0.0909,5.0,0.3114,0.000225,No
+Nilphamari,NDBI,no trend,0.6962,-0.1091,-6.0,-0.3904,-0.00052,No
+Nilphamari,NDVI,no trend,0.6404,0.1273,7.0,0.4671,0.001286,No
+Nilphamari,PopDensity_per_km2,increasing,0.0008,0.7273,40.0,3.3361,0.0738,Yes
+Nilphamari,Rainfall_mm,no trend,0.2758,-0.2727,-15.0,-1.0899,-51.385867,No
+Nilphamari,SoilOC_g_per_kg,no trend,1.0,0.0,0.0,0,0.0,No
+Nilphamari,TreeCover_frac,increasing,0.0081,0.5455,30.0,2.6473,0.010833,Yes
+Nilphamari,UHI_degC,decreasing,0.043,-0.4909,-27.0,-2.0241,-0.079867,Yes
+Noakhali,AirTemp_degC,increasing,0.0195,0.5636,31.0,2.3355,0.0639,Yes
+Noakhali,Dewpoint_degC,no trend,1.0,-0.0182,-1.0,0.0,-0.0227,No
+Noakhali,Drought_Index,no trend,0.5334,-0.1636,-9.0,-0.6228,-0.012771,No
+Noakhali,EVI,no trend,0.1195,0.3818,21.0,1.557,0.001883,No
+Noakhali,Fire_T21_K,no trend,0.0837,0.3636,20.0,1.7297,0.0,No
+Noakhali,JRC_Water_pct,no trend,1.0,0.0,0.0,0,0.0,No
+Noakhali,LST_degC,no trend,0.0868,-0.4182,-23.0,-1.7127,-0.078,No
+Noakhali,MNDWI,no trend,0.2415,0.2909,16.0,1.1713,0.00049,No
+Noakhali,NDBI,no trend,0.0868,-0.4182,-23.0,-1.7127,-0.002225,No
+Noakhali,NDVI,no trend,0.5334,0.1636,9.0,0.6228,0.001556,No
+Noakhali,PopDensity_per_km2,increasing,0.0008,0.7273,40.0,3.3361,0.107333,Yes
+Noakhali,Rainfall_mm,no trend,0.5334,-0.1636,-9.0,-0.6228,-40.666767,No
+Noakhali,SoilOC_g_per_kg,no trend,1.0,0.0,0.0,0,0.0,No
+Noakhali,TreeCover_frac,increasing,0.0081,0.5455,30.0,2.6473,0.005656,Yes
+Noakhali,UHI_degC,decreasing,0.0195,-0.5636,-31.0,-2.3355,-0.0727,Yes
+Pabna,AirTemp_degC,no trend,0.1611,0.3455,19.0,1.4013,0.034775,No
+Pabna,Dewpoint_degC,no trend,0.6404,-0.1273,-7.0,-0.4671,-0.005,No
+Pabna,Drought_Index,no trend,1.0,-0.0182,-1.0,0.0,-0.0007,No
+Pabna,EVI,increasing,0.0031,0.7091,39.0,2.9583,0.00476,Yes
+Pabna,Fire_T21_K,no trend,0.7555,-0.0909,-5.0,-0.3114,-0.139688,No
+Pabna,JRC_Water_pct,no trend,1.0,0.0,0.0,0,0.0,No
+Pabna,LST_degC,no trend,0.0868,-0.4182,-23.0,-1.7127,-0.1104,No
+Pabna,MNDWI,no trend,0.5334,-0.1636,-9.0,-0.6228,-0.0003,No
+Pabna,NDBI,no trend,0.2129,-0.3091,-17.0,-1.2456,-0.001225,No
+Pabna,NDVI,increasing,0.0127,0.6,33.0,2.4912,0.003937,Yes
+Pabna,PopDensity_per_km2,increasing,0.0008,0.7273,40.0,3.3361,0.075067,Yes
+Pabna,Rainfall_mm,no trend,1.0,-0.0182,-1.0,0.0,-1.343,No
+Pabna,SoilOC_g_per_kg,no trend,1.0,0.0,0.0,0,0.0,No
+Pabna,TreeCover_frac,increasing,0.0081,0.5455,30.0,2.6473,0.006789,Yes
+Pabna,UHI_degC,no trend,0.8763,-0.0545,-3.0,-0.1557,-0.002071,No
+Panchagarh,AirTemp_degC,no trend,0.2129,0.3091,17.0,1.2456,0.044425,No
+Panchagarh,Dewpoint_degC,no trend,0.6404,-0.1273,-7.0,-0.4671,-0.01665,No
+Panchagarh,Drought_Index,no trend,0.5334,-0.1636,-9.0,-0.6228,-0.01135,No
+Panchagarh,EVI,increasing,0.043,0.4909,27.0,2.0241,0.004417,Yes
+Panchagarh,Fire_T21_K,no trend,0.9378,0.0364,2.0,0.0781,0.00698,No
+Panchagarh,JRC_Water_pct,no trend,1.0,0.0,0.0,0,0.0,No
+Panchagarh,LST_degC,no trend,0.0617,-0.4545,-25.0,-1.8684,-0.1029,No
+Panchagarh,MNDWI,no trend,0.1379,0.3636,20.0,1.4837,0.000325,No
+Panchagarh,NDBI,decreasing,0.0293,-0.5273,-29.0,-2.1798,-0.004825,Yes
+Panchagarh,NDVI,no trend,1.0,0.0182,1.0,0.0,0.000825,No
+Panchagarh,PopDensity_per_km2,increasing,0.0008,0.7273,40.0,3.3361,0.0506,Yes
+Panchagarh,Rainfall_mm,no trend,0.5334,-0.1636,-9.0,-0.6228,-31.9683,No
+Panchagarh,SoilOC_g_per_kg,no trend,1.0,0.0,0.0,0,0.0,No
+Panchagarh,TreeCover_frac,increasing,0.0081,0.5455,30.0,2.6473,0.012756,Yes
+Panchagarh,UHI_degC,no trend,0.0617,-0.4545,-25.0,-1.8684,-0.066471,No
+Patuakhali,AirTemp_degC,no trend,0.1195,0.3818,21.0,1.557,0.04066,No
+Patuakhali,Dewpoint_degC,no trend,0.8763,-0.0545,-3.0,-0.1557,-0.00986,No
+Patuakhali,Drought_Index,no trend,0.8763,-0.0545,-3.0,-0.1557,-0.00778,No
+Patuakhali,EVI,no trend,0.0617,0.4545,25.0,1.8684,0.002943,No
+Patuakhali,Fire_T21_K,no trend,0.4414,-0.1818,-10.0,-0.7699,0.0,No
+Patuakhali,JRC_Water_pct,no trend,1.0,0.0,0.0,0,0.0,No
+Patuakhali,LST_degC,no trend,0.3502,-0.2364,-13.0,-0.9342,-0.069567,No
+Patuakhali,MNDWI,no trend,1.0,-0.0182,-1.0,0.0,-0.000271,No
+Patuakhali,NDBI,no trend,0.1195,-0.3818,-21.0,-1.557,-0.002233,No
+Patuakhali,NDVI,no trend,0.1195,0.3818,21.0,1.557,0.00278,No
+Patuakhali,PopDensity_per_km2,increasing,0.0008,0.7273,40.0,3.3361,0.014987,Yes
+Patuakhali,Rainfall_mm,no trend,0.8763,-0.0545,-3.0,-0.1557,-21.29176,No
+Patuakhali,SoilOC_g_per_kg,no trend,1.0,0.0,0.0,0,0.0,No
+Patuakhali,TreeCover_frac,increasing,0.0081,0.5455,30.0,2.6473,0.003456,Yes
+Patuakhali,UHI_degC,increasing,0.0081,0.6364,35.0,2.6469,0.079,Yes
+Pirojpur,AirTemp_degC,no trend,0.1611,0.3455,19.0,1.4013,0.03128,No
+Pirojpur,Dewpoint_degC,no trend,1.0,-0.0182,-1.0,0.0,-0.007575,No
+Pirojpur,Drought_Index,no trend,0.8763,-0.0545,-3.0,-0.1557,-0.003011,No
+Pirojpur,EVI,no trend,0.0617,0.4545,25.0,1.8684,0.002867,No
+Pirojpur,Fire_T21_K,no trend,0.8744,-0.0364,-2.0,-0.1581,0.0,No
+Pirojpur,JRC_Water_pct,no trend,1.0,0.0,0.0,0,0.0,No
+Pirojpur,LST_degC,no trend,0.3502,-0.2364,-13.0,-0.9342,-0.04454,No
+Pirojpur,MNDWI,no trend,1.0,-0.0182,-1.0,0.0,-1.3e-05,No
+Pirojpur,NDBI,no trend,0.4363,-0.2,-11.0,-0.7785,-0.001483,No
+Pirojpur,NDVI,no trend,0.0868,0.4182,23.0,1.7127,0.002833,No
+Pirojpur,PopDensity_per_km2,no trend,1.0,0.0,0.0,0,0.0,No
+Pirojpur,Rainfall_mm,no trend,0.8763,-0.0545,-3.0,-0.1557,-6.067556,No
+Pirojpur,SoilOC_g_per_kg,no trend,1.0,0.0,0.0,0,0.0,No
+Pirojpur,TreeCover_frac,increasing,0.0081,0.5455,30.0,2.6473,0.0036,Yes
+Pirojpur,UHI_degC,no trend,1.0,-0.0182,-1.0,0.0,0.0,No
+Rajbari,AirTemp_degC,no trend,0.2758,0.2727,15.0,1.0899,0.032375,No
+Rajbari,Dewpoint_degC,no trend,0.7555,-0.0909,-5.0,-0.3114,-0.0086,No
+Rajbari,Drought_Index,no trend,0.7555,-0.0909,-5.0,-0.3114,-0.00152,No
+Rajbari,EVI,increasing,0.0195,0.5636,31.0,2.3355,0.0049,Yes
+Rajbari,Fire_T21_K,no trend,0.1611,-0.3455,-19.0,-1.4013,-0.63335,No
+Rajbari,JRC_Water_pct,no trend,1.0,0.0,0.0,0,0.0,No
+Rajbari,LST_degC,no trend,0.0868,-0.4182,-23.0,-1.7127,-0.07536,No
+Rajbari,MNDWI,no trend,0.3502,-0.2364,-13.0,-0.9342,-0.000433,No
+Rajbari,NDBI,no trend,0.31,-0.2545,-14.0,-1.0151,-0.0006,No
+Rajbari,NDVI,no trend,0.0617,0.4545,25.0,1.8684,0.004125,No
+Rajbari,PopDensity_per_km2,increasing,0.0008,0.7273,40.0,3.3361,0.043525,Yes
+Rajbari,Rainfall_mm,no trend,0.7555,-0.0909,-5.0,-0.3114,-2.9932,No
+Rajbari,SoilOC_g_per_kg,no trend,1.0,0.0,0.0,0,0.0,No
+Rajbari,TreeCover_frac,increasing,0.0081,0.5455,30.0,2.6473,0.006056,Yes
+Rajbari,UHI_degC,no trend,0.1611,0.3455,19.0,1.4013,0.0769,No
+Rajshahi,AirTemp_degC,no trend,0.1611,0.3455,19.0,1.4013,0.032612,No
+Rajshahi,Dewpoint_degC,no trend,0.1611,-0.3455,-19.0,-1.4013,-0.031844,No
+Rajshahi,Drought_Index,no trend,0.7555,-0.0909,-5.0,-0.3114,-0.00695,No
+Rajshahi,EVI,no trend,0.1611,0.3455,19.0,1.4013,0.002,No
+Rajshahi,Fire_T21_K,no trend,0.4363,0.2,11.0,0.7785,0.25796,No
+Rajshahi,JRC_Water_pct,no trend,1.0,0.0,0.0,0,0.0,No
+Rajshahi,LST_degC,no trend,0.1195,-0.3818,-21.0,-1.557,-0.05666,No
+Rajshahi,MNDWI,no trend,0.3502,0.2364,13.0,0.9342,0.000775,No
+Rajshahi,NDBI,no trend,0.1611,-0.3455,-19.0,-1.4013,-0.001375,No
+Rajshahi,NDVI,no trend,0.6404,0.1273,7.0,0.4671,0.00122,No
+Rajshahi,PopDensity_per_km2,increasing,0.0008,0.7273,40.0,3.3361,0.060583,Yes
+Rajshahi,Rainfall_mm,no trend,0.7555,-0.0909,-5.0,-0.3114,-10.55095,No
+Rajshahi,SoilOC_g_per_kg,no trend,1.0,0.0,0.0,0,0.0,No
+Rajshahi,TreeCover_frac,increasing,0.0081,0.5455,30.0,2.6473,0.005056,Yes
+Rajshahi,UHI_degC,no trend,0.5334,-0.1636,-9.0,-0.6228,-0.028933,No
+Rangamati,AirTemp_degC,increasing,0.0293,0.5273,29.0,2.1798,0.05564,Yes
+Rangamati,Dewpoint_degC,no trend,0.8763,-0.0545,-3.0,-0.1557,-0.0031,No
+Rangamati,Drought_Index,no trend,0.6404,-0.1273,-7.0,-0.4671,-0.01275,No
+Rangamati,EVI,no trend,0.6404,-0.1273,-7.0,-0.4671,-0.00105,No
+Rangamati,Fire_T21_K,no trend,0.8763,0.0545,3.0,0.1557,0.06739,No
+Rangamati,JRC_Water_pct,no trend,1.0,0.0,0.0,0,0.0,No
+Rangamati,LST_degC,no trend,0.8763,-0.0545,-3.0,-0.1557,-0.0339,No
+Rangamati,MNDWI,decreasing,0.0127,-0.6,-33.0,-2.4912,-0.001256,Yes
+Rangamati,NDBI,no trend,0.4363,0.2,11.0,0.7785,0.002075,No
+Rangamati,NDVI,no trend,0.8763,-0.0545,-3.0,-0.1557,-0.000363,No
+Rangamati,PopDensity_per_km2,increasing,0.0008,0.7273,40.0,3.3361,0.008025,Yes
+Rangamati,Rainfall_mm,no trend,0.6404,-0.1273,-7.0,-0.4671,-39.806925,No
+Rangamati,SoilOC_g_per_kg,no trend,1.0,0.0,0.0,0,0.0,No
+Rangamati,TreeCover_frac,decreasing,0.0081,-0.5455,-30.0,-2.6473,-0.000389,Yes
+Rangamati,UHI_degC,no trend,1.0,-0.0182,-1.0,0.0,0.0,No
+Rangpur,AirTemp_degC,no trend,0.1611,0.3455,19.0,1.4013,0.055757,No
+Rangpur,Dewpoint_degC,no trend,0.4363,-0.2,-11.0,-0.7785,-0.020344,No
+Rangpur,Drought_Index,no trend,0.3502,-0.2364,-13.0,-0.9342,-0.018229,No
+Rangpur,EVI,increasing,0.0235,0.5455,30.0,2.2645,0.003129,Yes
+Rangpur,Fire_T21_K,no trend,1.0,0.0,0.0,0,0.0,No
+Rangpur,JRC_Water_pct,no trend,1.0,0.0,0.0,0,0.0,No
+Rangpur,LST_degC,no trend,0.1611,-0.3455,-19.0,-1.4013,-0.074971,No
+Rangpur,MNDWI,no trend,0.8763,0.0545,3.0,0.1557,0.000475,No
+Rangpur,NDBI,no trend,0.8763,-0.0545,-3.0,-0.1557,-0.000463,No
+Rangpur,NDVI,no trend,0.7555,0.0909,5.0,0.3114,0.000933,No
+Rangpur,PopDensity_per_km2,increasing,0.0008,0.7273,40.0,3.3361,0.068617,Yes
+Rangpur,Rainfall_mm,no trend,0.3502,-0.2364,-13.0,-0.9342,-40.65595,No
+Rangpur,SoilOC_g_per_kg,no trend,1.0,0.0,0.0,0,0.0,No
+Rangpur,TreeCover_frac,increasing,0.0081,0.5455,30.0,2.6473,0.0099,Yes
+Rangpur,UHI_degC,no trend,0.0868,-0.4182,-23.0,-1.7127,-0.065511,No
+Satkhira,AirTemp_degC,no trend,0.6404,0.1273,7.0,0.4671,0.01155,No
+Satkhira,Dewpoint_degC,no trend,0.8763,-0.0545,-3.0,-0.1557,-0.013717,No
+Satkhira,Drought_Index,no trend,0.7555,-0.0909,-5.0,-0.3114,-0.00351,No
+Satkhira,EVI,increasing,0.0081,0.6364,35.0,2.6469,0.002844,Yes
+Satkhira,Fire_T21_K,no trend,0.1602,-0.2364,-13.0,-1.4045,0.0,No
+Satkhira,JRC_Water_pct,no trend,1.0,0.0,0.0,0,0.0,No
+Satkhira,LST_degC,no trend,0.0617,-0.4545,-25.0,-1.8684,-0.074717,No
+Satkhira,MNDWI,no trend,0.5334,-0.1636,-9.0,-0.6228,-0.00042,No
+Satkhira,NDBI,no trend,0.0868,-0.4182,-23.0,-1.7127,-0.00055,No
+Satkhira,NDVI,increasing,0.043,0.4909,27.0,2.0241,0.002829,Yes
+Satkhira,PopDensity_per_km2,increasing,0.0008,0.7273,40.0,3.3361,0.016238,Yes
+Satkhira,Rainfall_mm,no trend,0.7555,-0.0909,-5.0,-0.3114,-6.46719,No
+Satkhira,SoilOC_g_per_kg,no trend,1.0,0.0,0.0,0,0.0,No
+Satkhira,TreeCover_frac,increasing,0.0081,0.5455,30.0,2.6473,0.002311,Yes
+Satkhira,UHI_degC,no trend,0.3166,0.2182,12.0,1.0014,0.0,No
+Shariatpur,AirTemp_degC,no trend,0.1195,0.3818,21.0,1.557,0.0488,No
+Shariatpur,Dewpoint_degC,no trend,1.0,0.0182,1.0,0.0,0.005833,No
+Shariatpur,Drought_Index,no trend,0.7555,-0.0909,-5.0,-0.3114,-0.003244,No
+Shariatpur,EVI,no trend,0.1195,0.3818,21.0,1.557,0.0027,No
+Shariatpur,Fire_T21_K,no trend,0.8133,0.0727,4.0,0.2362,0.104383,No
+Shariatpur,JRC_Water_pct,no trend,1.0,0.0,0.0,0,0.0,No
+Shariatpur,LST_degC,no trend,0.2758,-0.2727,-15.0,-1.0899,-0.059657,No
+Shariatpur,MNDWI,decreasing,0.0127,-0.6,-33.0,-2.4912,-0.00168,Yes
+Shariatpur,NDBI,no trend,0.0725,-0.4364,-24.0,-1.796,-0.001017,No
+Shariatpur,NDVI,increasing,0.043,0.4909,27.0,2.0241,0.003214,Yes
+Shariatpur,PopDensity_per_km2,increasing,0.0008,0.7273,40.0,3.3361,0.030687,Yes
+Shariatpur,Rainfall_mm,no trend,0.7555,-0.0909,-5.0,-0.3114,-6.824511,No
+Shariatpur,SoilOC_g_per_kg,no trend,1.0,0.0,0.0,0,0.0,No
+Shariatpur,TreeCover_frac,increasing,0.0081,0.5455,30.0,2.6473,0.002678,Yes
+Shariatpur,UHI_degC,increasing,0.043,0.4909,27.0,2.0241,0.14005,Yes
+Sherpur,AirTemp_degC,increasing,0.043,0.4909,27.0,2.0241,0.06226,Yes
+Sherpur,Dewpoint_degC,no trend,0.8763,0.0545,3.0,0.1557,0.0045,No
+Sherpur,Drought_Index,no trend,0.8763,-0.0545,-3.0,-0.1557,-0.013233,No
+Sherpur,EVI,increasing,0.0195,0.5636,31.0,2.3355,0.0031,Yes
+Sherpur,Fire_T21_K,no trend,0.0983,0.4,22.0,1.6533,0.65,No
+Sherpur,JRC_Water_pct,no trend,1.0,0.0,0.0,0,0.0,No
+Sherpur,LST_degC,no trend,0.1195,-0.3818,-21.0,-1.557,-0.066133,No
+Sherpur,MNDWI,no trend,0.3502,0.2364,13.0,0.9342,0.000757,No
+Sherpur,NDBI,no trend,0.6962,-0.1091,-6.0,-0.3904,-0.001229,No
+Sherpur,NDVI,no trend,0.1611,0.3455,19.0,1.4013,0.002057,No
+Sherpur,PopDensity_per_km2,increasing,0.0008,0.7273,40.0,3.3361,0.023675,Yes
+Sherpur,Rainfall_mm,no trend,0.7555,-0.0909,-5.0,-0.3114,-34.121233,No
+Sherpur,SoilOC_g_per_kg,no trend,1.0,0.0,0.0,0,0.0,No
+Sherpur,TreeCover_frac,increasing,0.0081,0.5455,30.0,2.6473,0.007356,Yes
+Sherpur,UHI_degC,no trend,0.1608,-0.2727,-15.0,-1.4023,0.0,No
+Sirajganj,AirTemp_degC,no trend,0.0868,0.4182,23.0,1.7127,0.04735,No
+Sirajganj,Dewpoint_degC,no trend,0.8763,-0.0545,-3.0,-0.1557,-0.002,No
+Sirajganj,Drought_Index,no trend,0.7555,-0.0909,-5.0,-0.3114,-0.00535,No
+Sirajganj,EVI,increasing,0.0081,0.6364,35.0,2.6469,0.0033,Yes
+Sirajganj,Fire_T21_K,no trend,0.2758,-0.2727,-15.0,-1.0899,-0.162133,No
+Sirajganj,JRC_Water_pct,no trend,1.0,0.0,0.0,0,0.0,No
+Sirajganj,LST_degC,no trend,0.2129,-0.3091,-17.0,-1.2456,-0.05522,No
+Sirajganj,MNDWI,no trend,1.0,-0.0182,-1.0,0.0,-0.00025,No
+Sirajganj,NDBI,no trend,1.0,-0.0182,-1.0,0.0,-5e-05,No
+Sirajganj,NDVI,increasing,0.0127,0.6,33.0,2.4912,0.0025,Yes
+Sirajganj,PopDensity_per_km2,increasing,0.0008,0.7273,40.0,3.3361,0.0868,Yes
+Sirajganj,Rainfall_mm,no trend,0.7555,-0.0909,-5.0,-0.3114,-10.34995,No
+Sirajganj,SoilOC_g_per_kg,no trend,1.0,0.0,0.0,0,0.0,No
+Sirajganj,TreeCover_frac,increasing,0.0081,0.5455,30.0,2.6473,0.007544,Yes
+Sirajganj,UHI_degC,no trend,1.0,0.0182,1.0,0.0,0.003011,No
+Sunamganj,AirTemp_degC,increasing,0.0195,0.5636,31.0,2.3355,0.073589,Yes
+Sunamganj,Dewpoint_degC,no trend,0.2129,0.3091,17.0,1.2456,0.024171,No
+Sunamganj,Drought_Index,no trend,0.5334,-0.1636,-9.0,-0.6228,-0.00635,No
+Sunamganj,EVI,increasing,0.043,0.4909,27.0,2.0241,0.0032,Yes
+Sunamganj,Fire_T21_K,no trend,0.5334,0.1636,9.0,0.6228,0.113033,No
+Sunamganj,JRC_Water_pct,no trend,1.0,0.0,0.0,0,0.0,No
+Sunamganj,LST_degC,no trend,0.3502,-0.2364,-13.0,-0.9342,-0.032933,No
+Sunamganj,MNDWI,no trend,0.2129,-0.3091,-17.0,-1.2456,-0.001686,No
+Sunamganj,NDBI,decreasing,0.043,-0.4909,-27.0,-2.0241,-0.00122,Yes
+Sunamganj,NDVI,no trend,0.6404,0.1273,7.0,0.4671,0.00236,No
+Sunamganj,PopDensity_per_km2,increasing,0.0008,0.7273,40.0,3.3361,0.064633,Yes
+Sunamganj,Rainfall_mm,no trend,0.5334,-0.1636,-9.0,-0.6228,-24.72795,No
+Sunamganj,SoilOC_g_per_kg,no trend,1.0,0.0,0.0,0,0.0,No
+Sunamganj,TreeCover_frac,increasing,0.0081,0.5455,30.0,2.6473,0.001189,Yes
+Sunamganj,UHI_degC,no trend,0.2129,-0.3091,-17.0,-1.2456,-0.1697,No
+Sylhet,AirTemp_degC,increasing,0.01,0.6182,34.0,2.5769,0.0742,Yes
+Sylhet,Dewpoint_degC,no trend,0.3502,0.2364,13.0,0.9342,0.034683,No
+Sylhet,Drought_Index,no trend,0.8763,0.0545,3.0,0.1557,0.004462,No
+Sylhet,EVI,no trend,0.0617,0.4545,25.0,1.8684,0.00224,No
+Sylhet,Fire_T21_K,no trend,0.6404,-0.1273,-7.0,-0.4671,-0.202217,No
+Sylhet,JRC_Water_pct,no trend,1.0,0.0,0.0,0,0.0,No
+Sylhet,LST_degC,no trend,0.0868,-0.4182,-23.0,-1.7127,-0.122025,No
+Sylhet,MNDWI,no trend,0.1611,-0.3455,-19.0,-1.4013,-0.001167,No
+Sylhet,NDBI,no trend,0.8763,0.0545,3.0,0.1557,0.000133,No
+Sylhet,NDVI,no trend,0.31,0.2545,14.0,1.0151,0.00222,No
+Sylhet,PopDensity_per_km2,increasing,0.0008,0.7273,40.0,3.3361,0.142717,Yes
+Sylhet,Rainfall_mm,no trend,0.7555,0.0909,5.0,0.3114,17.233812,No
+Sylhet,SoilOC_g_per_kg,no trend,1.0,0.0,0.0,0,0.0,No
+Sylhet,TreeCover_frac,increasing,0.0081,0.5455,30.0,2.6473,0.0005,Yes
+Sylhet,UHI_degC,no trend,0.0617,-0.4545,-25.0,-1.8684,-0.0996,No
+Tangail,AirTemp_degC,no trend,0.0868,0.4182,23.0,1.7127,0.05565,No
+Tangail,Dewpoint_degC,no trend,1.0,0.0182,1.0,0.0,0.00342,No
+Tangail,Drought_Index,no trend,0.8763,-0.0545,-3.0,-0.1557,-0.0026,No
+Tangail,EVI,increasing,0.0081,0.6364,35.0,2.6469,0.0038,Yes
+Tangail,Fire_T21_K,no trend,0.4363,-0.2,-11.0,-0.7785,-0.39745,No
+Tangail,JRC_Water_pct,no trend,1.0,0.0,0.0,0,0.0,No
+Tangail,LST_degC,no trend,0.2758,-0.2727,-15.0,-1.0899,-0.040014,No
+Tangail,MNDWI,no trend,0.3904,-0.2182,-12.0,-0.859,-0.0002,No
+Tangail,NDBI,no trend,1.0,-0.0182,-1.0,0.0,-2.5e-05,No
+Tangail,NDVI,no trend,0.0617,0.4545,25.0,1.8684,0.0028,No
+Tangail,PopDensity_per_km2,increasing,0.0008,0.7273,40.0,3.3361,0.039867,Yes
+Tangail,Rainfall_mm,no trend,0.8763,-0.0545,-3.0,-0.1557,-5.2986,No
+Tangail,SoilOC_g_per_kg,no trend,1.0,0.0,0.0,0,0.0,No
+Tangail,TreeCover_frac,increasing,0.0081,0.5455,30.0,2.6473,0.008111,Yes
+Tangail,UHI_degC,no trend,0.3502,0.2364,13.0,0.9342,0.0103,No
+Thakurgaon,AirTemp_degC,no trend,0.2129,0.3091,17.0,1.2456,0.0449,No
+Thakurgaon,Dewpoint_degC,no trend,0.4363,-0.2,-11.0,-0.7785,-0.02255,No
+Thakurgaon,Drought_Index,no trend,0.2758,-0.2727,-15.0,-1.0899,-0.02035,No
+Thakurgaon,EVI,no trend,0.0868,0.4182,23.0,1.7127,0.0031,No
+Thakurgaon,Fire_T21_K,no trend,0.2628,0.2727,15.0,1.1197,3.8,No
+Thakurgaon,JRC_Water_pct,no trend,1.0,0.0,0.0,0,0.0,No
+Thakurgaon,LST_degC,no trend,0.0868,-0.4182,-23.0,-1.7127,-0.073257,No
+Thakurgaon,MNDWI,no trend,0.8763,0.0545,3.0,0.1557,0.0003,No
+Thakurgaon,NDBI,no trend,0.0868,-0.4182,-23.0,-1.7127,-0.003614,No
+Thakurgaon,NDVI,no trend,0.8763,0.0545,3.0,0.1557,0.0012,No
+Thakurgaon,PopDensity_per_km2,increasing,0.0008,0.7273,40.0,3.3361,0.043025,Yes
+Thakurgaon,Rainfall_mm,no trend,0.2758,-0.2727,-15.0,-1.0899,-50.193713,No
+Thakurgaon,SoilOC_g_per_kg,no trend,1.0,0.0,0.0,0,0.0,No
+Thakurgaon,TreeCover_frac,increasing,0.0081,0.5455,30.0,2.6473,0.010456,Yes
+Thakurgaon,UHI_degC,decreasing,0.004,-0.6727,-37.0,-2.8792,-0.065183,Yes
